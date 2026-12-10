@@ -16,6 +16,11 @@ function render(data) {
   const gap = data.verifiedScore - data.nextCheckpoint;
   $("remaining").textContent = Number.isSafeInteger(gap) ? Math.max(0, gap).toLocaleString() + " cuts remaining" : "";
   $("auto").textContent = data.autoSubmit === "UNARMED" ? "UNARMED" : "UNKNOWN · review required";
+  const practice = data.practice;
+  if (practice && Number.isSafeInteger(practice.candidate) && Number.isSafeInteger(practice.priorPortfolio) && Number.isSafeInteger(practice.delta)) {
+    $("practice").textContent = display(practice.candidate) + " vs " + display(practice.priorPortfolio) + " (" + practice.delta.toLocaleString() + ")";
+    $("practice-note").textContent = (practice.audit === "PENDING" ? "Independent audit pending" : "Audit status unknown") + " · Observed " + when(practice.observedAt) + " · Practice only; scored portfolio unchanged.";
+  } else { $("practice").textContent = "Unavailable"; $("practice-note").textContent = "Practice results do not change the scored portfolio."; }
   const jobs = Array.isArray(data.notebooks) ? data.notebooks : [];
   $("notebooks").replaceChildren(...(jobs.length ? jobs.map(job => {
     const item = document.createElement("li"), label = document.createTextNode(String(job.label || "Notebook") + " · ");
