@@ -38,7 +38,7 @@ function render(data) {
 async function refresh() {
   if (busy) return; busy = true; $("refresh").disabled = true;
   try {
-    const response = await fetch("https://raw.githubusercontent.com/SupratimSircar05/santa-2026-progress/main/status.json?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(12000)});
+    const response = await fetch("status.json?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(12000)});
     if (!response.ok) throw new Error("status unavailable");
     const data = await response.json();
     if (data.schema !== 1 || !Number.isFinite(Date.parse(data.asOf))) throw new Error("invalid status");
