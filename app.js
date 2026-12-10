@@ -20,7 +20,10 @@ function render(data) {
   $("notebooks").replaceChildren(...(jobs.length ? jobs.map(job => {
     const item = document.createElement("li"), label = document.createTextNode(String(job.label || "Notebook") + " · ");
     const state = document.createElement("span"); state.className = "status " + (/^(RUNNING|COMPLETE)$/.test(job.status) ? "good" : "warn");
-    state.textContent = String(job.status || "UNREPORTED").replaceAll("_", " "); item.append(label, state); return item;
+    state.textContent = String(job.status || "UNREPORTED").replaceAll("_", " "); item.append(label, state);
+    const observed = document.createElement("small"); observed.className = "job-time";
+    observed.textContent = job.observedAt ? " · Last checked " + when(job.observedAt) : " · Check unavailable";
+    item.append(observed); return item;
   }) : [Object.assign(document.createElement("li"), {textContent: "Notebook status unavailable."})]));
   const alerts = Array.isArray(data.alerts) ? data.alerts : [];
   $("alerts").replaceChildren(...(alerts.length ? alerts : ["No reported connection problems."]).map(text => Object.assign(document.createElement("li"), {textContent: String(text)})));
