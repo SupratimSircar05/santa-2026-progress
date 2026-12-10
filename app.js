@@ -13,7 +13,7 @@ function render(data) {
   $("accepted").textContent = display(data.acceptedScore);
   $("leader").textContent = display(data.leaderScore);
   $("checkpoint").textContent = display(data.nextCheckpoint);
-  const gap = data.verifiedScore - data.nextCheckpoint;
+  const gap = Number.isSafeInteger(data.verifiedScore) && Number.isSafeInteger(data.nextCheckpoint) ? data.verifiedScore - data.nextCheckpoint : null;
   $("remaining").textContent = Number.isSafeInteger(gap) ? Math.max(0, gap).toLocaleString() + " cuts remaining" : "";
   $("auto").textContent = data.autoSubmit === "UNARMED" ? "UNARMED" : "UNKNOWN · review required";
   const practice = data.practice;
