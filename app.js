@@ -19,7 +19,7 @@ function render(data) {
   const practice = data.practice;
   if (practice && Number.isSafeInteger(practice.candidate) && Number.isSafeInteger(practice.priorPortfolio) && Number.isSafeInteger(practice.delta)) {
     $("practice").textContent = display(practice.candidate) + " vs " + display(practice.priorPortfolio) + " (" + practice.delta.toLocaleString() + ")";
-    $("practice-note").textContent = (practice.audit === "PENDING" ? "Independent audit pending" : "Audit status unknown") + " · Observed " + when(practice.observedAt) + " · Practice only; scored portfolio unchanged.";
+    $("practice-note").textContent = (practice.audit === "CONFIRMED" ? "Independent audit confirmed; promoted to practice portfolio" : practice.audit === "PENDING" ? "Independent audit pending" : "Audit status unknown") + " · Observed " + when(practice.observedAt) + " · Practice only; scored portfolio unchanged.";
   } else { $("practice").textContent = "Unavailable"; $("practice-note").textContent = "Practice results do not change the scored portfolio."; }
   const jobs = Array.isArray(data.notebooks) ? data.notebooks : [];
   $("notebooks").replaceChildren(...(jobs.length ? jobs.map(job => {
