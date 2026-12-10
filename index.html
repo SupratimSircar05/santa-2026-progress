@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132f36">
+  <title>Santa solver progress</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">SANTA 2026 · THE ELF CALCULATOR</p><h1>Solver progress</h1></div><button id="refresh">Refresh</button></header>
+    <p id="freshness" class="notice" role="status">Loading status…</p>
+    <section class="scores" aria-label="Scores">
+      <article><p>Verified portfolio</p><strong id="verified">—</strong><small id="verified-note">Last saved checkpoint</small></article>
+      <article><p>Kaggle accepted</p><strong id="accepted">—</strong><small>Lower is better</small></article>
+      <article><p>Leaderboard leader</p><strong id="leader">—</strong><small>Latest live check</small></article>
+      <article><p>Next checkpoint</p><strong id="checkpoint">—</strong><small id="remaining"></small></article>
+    </section>
+    <section class="panel"><h2>Cloud notebooks</h2><ul id="notebooks"><li>Waiting for status.</li></ul></section>
+    <section class="panel"><h2>Automatic submission</h2><p id="auto" class="important">Unknown</p><p>Submission requires independent validation and the milestone or a first-place lead.</p></section>
+    <section class="panel"><h2>Alerts</h2><ul id="alerts"><li>Waiting for status.</li></ul></section>
+    <footer>Read-only view · Times shown in your device timezone</footer>
+  </main>
+</body>
+</html>
