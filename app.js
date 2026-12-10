@@ -23,7 +23,9 @@ function render(data) {
     state.textContent = String(job.status || "UNREPORTED").replaceAll("_", " "); item.append(label, state);
     const observed = document.createElement("small"); observed.className = "job-time";
     observed.textContent = job.observedAt ? " · Last checked " + when(job.observedAt) : " · Check unavailable";
-    item.append(observed); return item;
+    item.append(observed);
+    if (job.superseded === true) item.append(document.createTextNode(" · Retried in v2"));
+    return item;
   }) : [Object.assign(document.createElement("li"), {textContent: "Notebook status unavailable."})]));
   const alerts = Array.isArray(data.alerts) ? data.alerts : [];
   $("alerts").replaceChildren(...(alerts.length ? alerts : ["No reported connection problems."]).map(text => Object.assign(document.createElement("li"), {textContent: String(text)})));
