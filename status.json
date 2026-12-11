@@ -3,34 +3,34 @@
   "alerts": [
     "Both referees validated 124,829 for all 1,000 scored puzzles.",
     "Strict first place needs 2,748 more cuts.",
-    "Cache, owner-scope, and late-anchor practice comparisons produced zero cuts."
+    "Width recovery completed with no practice cuts. A wider seed pool is running."
   ],
-  "asOf": "2026-12-11T23:36:02.674644+00:00",
+  "asOf": "2026-12-11T23:51:40.569602+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU shared-path reversal",
-      "observedAt": "2026-12-11T23:36:02.674644+00:00",
+      "label": "GPU shared-path seed pool",
+      "observedAt": "2026-12-11T23:51:40.569602+00:00",
       "status": "RUNNING",
       "superseded": false
     },
     {
-      "label": "GPU probe dominance",
-      "observedAt": "2026-12-11T23:36:02.674644+00:00",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "GPU late-anchor search",
-      "observedAt": "2026-12-11T23:36:02.674644+00:00",
+      "label": "GPU register scheduling recovery",
+      "observedAt": "2026-12-11T23:51:40.569602+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU overlapping owner scopes",
-      "observedAt": "2026-12-11T23:36:02.674644+00:00",
+      "label": "GPU shared-path reversal",
+      "observedAt": "2026-12-11T23:51:40.569602+00:00",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU probe dominance",
+      "observedAt": "2026-12-11T23:51:40.569602+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
@@ -43,7 +43,7 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-11T23:36:02.674644+00:00",
+    "confirmedAt": "2026-12-11T23:51:40.569602+00:00",
     "delta": 0,
     "portfolio": 30163,
     "priorPortfolio": 30163,
