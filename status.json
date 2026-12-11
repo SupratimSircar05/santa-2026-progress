@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "asOf": "2026-12-11T12:53:10.357841+00:00",
+  "asOf": "2026-12-11T14:05:38.252390+00:00",
   "verifiedScore": 124833,
   "verifiedAt": "2026-12-11T12:41:53Z",
   "acceptedScore": 124866,
-  "leaderScore": 122136,
+  "leaderScore": 122128,
   "nextCheckpoint": 123881,
   "practice": {
     "portfolio": 30192,
@@ -17,44 +17,38 @@
   "autoSubmit": "UNARMED",
   "notebooks": [
     {
-      "label": "Signed-prefix T4",
+      "label": "Cost-ranked affine practice T4",
+      "status": "COMPLETE, VERIFIED PRACTICE SAVINGS",
+      "observedAt": "2026-12-11T14:05:38.252390+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Cost-ranked affine scored panels",
       "status": "COMPLETE, ZERO GAIN",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "observedAt": "2026-12-11T14:05:38.252390+00:00",
       "superseded": false
     },
     {
-      "label": "Shared-helper practice T4",
-      "status": "COMPLETE, SAVED 1",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
-      "superseded": false
-    },
-    {
-      "label": "Shared-helper scored T4",
-      "status": "COMPLETE, ZERO GAIN",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
-      "superseded": false
-    },
-    {
-      "label": "Paired-helper T4",
-      "status": "COMPLETE, ZERO GAIN",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
-      "superseded": false
-    },
-    {
-      "label": "Two-tier bridge T4",
-      "status": "COMPLETE, ZERO GAIN",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
-      "superseded": false
-    },
-    {
-      "label": "Expanded bridge T4",
+      "label": "Linked-exit practice T4",
       "status": "EXECUTION UNREPORTED",
-      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "observedAt": "2026-12-11T14:05:38.252390+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Affine practice spot-check T4",
+      "status": "EXECUTION UNREPORTED",
+      "observedAt": "2026-12-11T14:05:38.252390+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Two-op practice TPU",
+      "status": "EXECUTION UNREPORTED",
+      "observedAt": "2026-12-11T14:05:38.252390+00:00",
       "superseded": false
     }
   ],
   "alerts": [
     "The 124,833 portfolio passed both validators on all 1,000 puzzles.",
-    "A strict lead requires 2,698 instruction cuts."
+    "A strict lead requires 2,706 instruction cuts."
   ]
 }
