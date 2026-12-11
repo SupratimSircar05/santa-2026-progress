@@ -1,30 +1,30 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Both exact validators passed the 124,829 checkpoint.",
-    "A strict lead requires 2,742 more cuts from the verified checkpoint.",
-    "Two Kaggle T4 experiments have detached cloud collectors."
+    "Both referees validated 124,829 for all 1,000 scored puzzles.",
+    "Strict first place needs 2,742 more cuts.",
+    "GPU catalog cache passed both practice repeats with zero instruction savings."
   ],
-  "asOf": "2026-12-11T23:12:47.799998+00:00",
+  "asOf": "2026-12-11T23:22:42.731511+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122088,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU cached arithmetic catalog",
-      "observedAt": "2026-12-11T23:12:47.799998+00:00",
+      "label": "GPU late-anchor search",
+      "observedAt": "2026-12-11T23:22:42.731511+00:00",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "GPU overlapping owner scopes",
-      "observedAt": "2026-12-11T23:12:47.799998+00:00",
+      "observedAt": "2026-12-11T23:22:42.731511+00:00",
       "status": "RUNNING",
       "superseded": false
     },
     {
-      "label": "GPU narrow-anchor owner search",
-      "observedAt": "2026-12-11T23:12:47.799998+00:00",
+      "label": "GPU cached arithmetic catalog",
+      "observedAt": "2026-12-11T23:22:42.731511+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
@@ -37,7 +37,7 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-11T22:54:26.480280+00:00",
+    "confirmedAt": "2026-12-11T23:22:42.731511+00:00",
     "delta": 0,
     "portfolio": 30163,
     "priorPortfolio": 30163,
