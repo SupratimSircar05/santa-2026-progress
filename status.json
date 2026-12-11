@@ -2,29 +2,35 @@
   "acceptedScore": 124831,
   "alerts": [
     "Both referees validated 124,829 for all 1,000 scored puzzles.",
-    "Strict first place needs 2,742 more cuts.",
-    "GPU catalog cache passed both practice repeats with zero instruction savings."
+    "Strict first place needs 2,748 more cuts.",
+    "Cache, owner-scope, and late-anchor practice comparisons produced zero cuts."
   ],
-  "asOf": "2026-12-11T23:22:42.731511+00:00",
+  "asOf": "2026-12-11T23:36:02.674644+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122088,
+  "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU late-anchor search",
-      "observedAt": "2026-12-11T23:22:42.731511+00:00",
+      "label": "GPU shared-path reversal",
+      "observedAt": "2026-12-11T23:36:02.674644+00:00",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU probe dominance",
+      "observedAt": "2026-12-11T23:36:02.674644+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU late-anchor search",
+      "observedAt": "2026-12-11T23:36:02.674644+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU overlapping owner scopes",
-      "observedAt": "2026-12-11T23:22:42.731511+00:00",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "GPU cached arithmetic catalog",
-      "observedAt": "2026-12-11T23:22:42.731511+00:00",
+      "observedAt": "2026-12-11T23:36:02.674644+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
@@ -37,7 +43,7 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-11T23:22:42.731511+00:00",
+    "confirmedAt": "2026-12-11T23:36:02.674644+00:00",
     "delta": 0,
     "portfolio": 30163,
     "priorPortfolio": 30163,
