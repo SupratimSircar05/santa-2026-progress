@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "asOf": "2026-12-11T15:40:40.170552+00:00",
+  "asOf": "2026-12-11T16:08:25.985843+00:00",
   "verifiedScore": 124832,
   "verifiedAt": "2026-12-11T15:37:10Z",
   "acceptedScore": 124866,
-  "leaderScore": 122128,
+  "leaderScore": 122120,
   "nextCheckpoint": 123881,
   "practice": {
     "portfolio": 30190,
@@ -17,32 +17,32 @@
   "autoSubmit": "UNARMED",
   "notebooks": [
     {
-      "label": "Shared intermediate T4",
-      "status": "COMPLETE, ZERO GAIN",
-      "observedAt": "2026-12-11T15:40:40.170552+00:00",
+      "label": "Fresh-neutral crossover T4",
+      "status": "ACCEPTED, EXECUTION UNREPORTED",
+      "observedAt": "2026-12-11T16:08:25.985843+00:00",
       "superseded": false
     },
     {
       "label": "Divisor intersection T4",
       "status": "ACCEPTED, EXECUTION UNREPORTED",
-      "observedAt": "2026-12-11T15:40:40.170552+00:00",
+      "observedAt": "2026-12-11T16:08:25.985843+00:00",
       "superseded": false
     },
     {
-      "label": "Predictive forest T4",
-      "status": "ACCEPTED, EXECUTION UNREPORTED",
-      "observedAt": "2026-12-11T15:40:40.170552+00:00",
+      "label": "Donor closure T4",
+      "status": "WAITING FOR GPU SLOT",
+      "observedAt": "2026-12-11T16:08:25.985843+00:00",
       "superseded": false
     },
     {
       "label": "Mixed radix TPU",
       "status": "WAITING FOR TPU SLOT",
-      "observedAt": "2026-12-11T15:40:40.170552+00:00",
+      "observedAt": "2026-12-11T16:08:25.985843+00:00",
       "superseded": false
     }
   ],
   "alerts": [
     "The 124,832 portfolio passed both validators on all 1,000 puzzles.",
-    "A strict lead requires 2,705 instruction cuts."
+    "A strict lead requires 2,713 instruction cuts."
   ]
 }
