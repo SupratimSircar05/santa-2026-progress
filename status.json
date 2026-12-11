@@ -1,1 +1,60 @@
-{"schema":1,"asOf":"2026-12-11T09:20:27.013366+00:00","verifiedScore":124837,"verifiedAt":"2026-12-11T09:19:24Z","acceptedScore":124866,"leaderScore":122166,"nextCheckpoint":123881,"practice":{"portfolio":30193,"priorPortfolio":30194,"delta":-1,"standalone":30204,"audit":"CONFIRMED","confirmedAt":"2026-12-10T06:33:00.731659+00:00"},"autoSubmit":"UNARMED","notebooks":[{"label":"Shared-product GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T06:53:36.543046+00:00","superseded":false},{"label":"Alternate-start GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T06:53:36.543046+00:00","superseded":false},{"label":"Targeted GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T06:53:36.543046+00:00","superseded":false},{"label":"Two-op TPU","status":"WAITING FOR DEVICE FIXTURE","observedAt":"2026-12-11T06:53:36.543046+00:00","superseded":false},{"label":"Paid-factor partial GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T07:48:06.414201+00:00","superseded":false},{"label":"Shared-factor priority GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T08:01:17.956438+00:00","superseded":false},{"label":"Paid-factor qualification GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T08:10:26.513835+00:00","superseded":false},{"label":"Two-target cone GPU","status":"TIMING GATE FAILED","observedAt":"2026-12-11T08:10:26.513835+00:00","superseded":false},{"label":"Global radix GPU","status":"TIMING GATE FAILED","observedAt":"2026-12-11T09:07:38.709056+00:00","superseded":false},{"label":"Affine remainder GPU","status":"TIMING GATE FAILED","observedAt":"2026-12-11T09:07:38.709056+00:00","superseded":false},{"label":"Complement frontier GPU","status":"COMPLETE, ZERO GAIN","observedAt":"2026-12-11T09:07:38.709056+00:00","superseded":false},{"label":"Hybrid radix GPU","status":"TIMING GATE FAILED","observedAt":"2026-12-11T09:20:27.013366+00:00","superseded":false},{"label":"Signed-prefix GPU","status":"EXECUTION UNREPORTED","observedAt":"2026-12-11T09:20:27.013366+00:00","superseded":false}],"alerts":["The 124,837 portfolio passed both validators on all 1,000 puzzles.","Eight independently verified cuts were promoted across seven puzzles.","A strict lead requires 2,672 more instruction cuts."]}
+{
+  "schema": 1,
+  "asOf": "2026-12-11T12:53:10.357841+00:00",
+  "verifiedScore": 124833,
+  "verifiedAt": "2026-12-11T12:41:53Z",
+  "acceptedScore": 124866,
+  "leaderScore": 122136,
+  "nextCheckpoint": 123881,
+  "practice": {
+    "portfolio": 30192,
+    "priorPortfolio": 30193,
+    "delta": -1,
+    "standalone": 30192,
+    "audit": "CONFIRMED",
+    "confirmedAt": "2026-12-11T10:03:53Z"
+  },
+  "autoSubmit": "UNARMED",
+  "notebooks": [
+    {
+      "label": "Signed-prefix T4",
+      "status": "COMPLETE, ZERO GAIN",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Shared-helper practice T4",
+      "status": "COMPLETE, SAVED 1",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Shared-helper scored T4",
+      "status": "COMPLETE, ZERO GAIN",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Paired-helper T4",
+      "status": "COMPLETE, ZERO GAIN",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Two-tier bridge T4",
+      "status": "COMPLETE, ZERO GAIN",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    },
+    {
+      "label": "Expanded bridge T4",
+      "status": "EXECUTION UNREPORTED",
+      "observedAt": "2026-12-11T12:53:10.357841+00:00",
+      "superseded": false
+    }
+  ],
+  "alerts": [
+    "The 124,833 portfolio passed both validators on all 1,000 puzzles.",
+    "A strict lead requires 2,698 instruction cuts."
+  ]
+}
