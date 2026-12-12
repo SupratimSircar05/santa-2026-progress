@@ -1,25 +1,25 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Exact referees validated 124,828 across all 1,000 scored puzzles.",
-    "Strict first place needs 2,747 more cuts.",
-    "Two T4 tests are running. Leaderboard submission 124,831 is complete."
+    "Kaggle accepted one submission at 124,831. Exact replay verifies 124,828 across all 1,000 puzzles.",
+    "Both T4 benchmarks completed, with no cuts on the 30,163-step practice portfolio.",
+    "Strict first place needs 2,747 more cuts. Next submission checkpoint is 123,881."
   ],
-  "asOf": "2026-12-12T00:12:07.469149+00:00",
+  "asOf": "2026-12-12T00:17:41.417967+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "GPU connected repair beam",
-      "observedAt": "2026-12-12T00:12:07.469149+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T00:17:41.417967+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU schedule-first candidate selection",
-      "observedAt": "2026-12-12T00:12:07.469149+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T00:17:41.417967+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -37,7 +37,7 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-11T23:57:03.046631+00:00",
+    "confirmedAt": "2026-12-12T00:17:41.417967+00:00",
     "delta": 0,
     "portfolio": 30163,
     "priorPortfolio": 30163,
