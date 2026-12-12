@@ -2,14 +2,14 @@
   "acceptedScore": 124795,
   "alerts": [
     "Kaggle accepted 124,795. Both exact checkers replayed all 1,000 puzzles with zero dead writes.",
-    "914 cuts to checkpoint 123,881. First place is 121,924. A strict lead needs 2,872 cuts.",
-    "Verified practice remains 30,140. The wider paired search completed both repeats without a new exact match.",
-    "Two Kaggle T4s are testing deeper rebuild strategies. A Colab T4 is repeating the strongest archived practice solver on the current baseline.",
-    "The archived solver offers 28 diagnostic cuts. Those tapes remain outside the practice portfolio while the matched repeat runs."
+    "914 cuts to checkpoint 123,881. First place is 121,920. A strict lead needs 2,876 cuts.",
+    "Verified practice remains 30,140. The Kaggle rebuild lanes each reached 34 of 200 practice puzzles.",
+    "The single-T4 Colab repeat passed all 12 hardware self-tests and reached 150 of 200 practice puzzles in the first repeat.",
+    "The exact two-program splice passed its synthetic checks. Its full practice benchmark has yet to run."
   ],
-  "asOf": "2026-12-12T22:00:22Z",
+  "asOf": "2026-12-12T22:10:28Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121924,
+  "leaderScore": 121920,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -128,13 +128,13 @@
     },
     {
       "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T21:57:08Z",
+      "observedAt": "2026-12-12T22:10:28Z",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Colab T4 shared-helper repeat",
-      "observedAt": "2026-12-12T21:59:42Z",
+      "observedAt": "2026-12-12T22:10:28Z",
       "status": "RUNNING",
       "superseded": false
     }
