@@ -1,11 +1,11 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "The verified practice portfolio is 30,161, with two new cuts backed up privately.",
-    "Both 50-puzzle scored pilots replayed exactly and saved zero instructions.",
-    "The TPU source is verified. Kaggle has yet to report execution."
+    "Exact replay confirms 124,827 across all 1,000 scored puzzles.",
+    "Kaggle accepted 124,831. A strict lead requires 2,746 more cuts.",
+    "Practice best is 30,161. Both 50-puzzle scored pilots saved zero instructions."
   ],
-  "asOf": "2026-12-12T00:41:00.128581+00:00",
+  "asOf": "2026-12-12T00:45:12.155518+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
@@ -50,6 +50,6 @@
     "standalone": 30161
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T00:07:59.608907+00:00",
-  "verifiedScore": 124828
+  "verifiedAt": "2026-12-12T00:44:31.463193+00:00",
+  "verifiedScore": 124827
 }
