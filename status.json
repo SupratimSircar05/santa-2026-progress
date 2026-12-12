@@ -1,26 +1,32 @@
 {
-  "acceptedScore": 124795,
+  "acceptedScore": 124794,
   "alerts": [
-    "Both exact referees validated 124,794 locally. The authored scored_0454 cut reduced 195 instructions to 194.",
-    "Kaggle accepted 124,795. First place is 121,914. A strict lead from the verified local file needs 2,881 more cuts.",
-    "The persistent CUDA practice repeats reached 30,112 and 30,109. Timeouts and repeat differences held qualification.",
-    "The dependency-reversal test is running on two Kaggle T4s. The stratified beam test was admitted on Kaggle after Colab failed to reconnect."
+    "Kaggle accepted 124,794 instructions. Both exact validators passed all 1,000 puzzles.",
+    "First place is 121,914. A strict lead needs 2,881 more cuts.",
+    "A new two-T4 benchmark is testing whether stable proof selection reduces run-to-run differences.",
+    "The dependency-reversal benchmark is still running. Its partial practice replay saved three instructions."
   ],
-  "asOf": "2026-12-12T23:50:51Z",
+  "asOf": "2026-12-12T23:57:23Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle T4 stratified beam practice",
-      "observedAt": "2026-12-12T23:50:51Z",
-      "status": "UNREPORTED",
+      "label": "Kaggle T4 canonical proof selection",
+      "observedAt": "2026-12-12T23:57:23Z",
+      "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 dependency reversal benchmark",
-      "observedAt": "2026-12-12T23:50:51Z",
+      "observedAt": "2026-12-12T23:54:15Z",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 stratified beam practice",
+      "observedAt": "2026-12-12T23:54:15Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
