@@ -4,17 +4,17 @@
     "Kaggle accepted 124,795. First place is 121,914. A strict lead needs 2,882 cuts.",
     "Practice is 30,128 after a 12-write improvement, with both exact referees passing 200 of 200.",
     "The 50-puzzle scored pilot passed both exact referees at 7,550. The paired arms saved zero scored writes.",
-    "The Colab overlap test tied its practice control. Colab disconnected during reroot startup. The exact benchmark was moved to Kaggle."
+    "The Colab overlap test tied its practice control. The reroot benchmark recovered from Colab\u2019s disconnect and passed its startup fixture on two Kaggle T4 GPUs."
   ],
-  "asOf": "2026-12-12T23:35:11Z",
+  "asOf": "2026-12-12T23:36:42Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 dependency reversal benchmark",
-      "observedAt": "2026-12-12T23:35:11Z",
-      "status": "STARTING",
+      "observedAt": "2026-12-12T23:36:05.954972+00:00",
+      "status": "RUNNING",
       "superseded": false
     },
     {
