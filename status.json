@@ -3,10 +3,10 @@
   "alerts": [
     "Kaggle accepted 124,795. Both exact referees replayed all 1,000 puzzles with zero dead writes.",
     "914 cuts to checkpoint 123,881. Live leader 121,940. A strict lead needs 2,856 cuts.",
-    "The expanded T4 benchmark covered all 211 previously skipped orientations. Practice held at 30,141 in both repeats.",
-    "The four-write exchange is running on Colab T4. Kaggle has yet to report results for the two GPU jobs and one TPU job."
+    "Expanded orientation and four-write exchange finished both practice repeats. The best practice portfolio remains 30,141.",
+    "Colab T4 is testing the shared numerator and divisor. A separate Kaggle T4 editor is testing register rematerialization."
   ],
-  "asOf": "2026-12-12T21:24:08Z",
+  "asOf": "2026-12-12T21:33:02Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121940,
   "nextCheckpoint": 123881,
@@ -97,7 +97,19 @@
     },
     {
       "label": "Colab T4 four-write exchange",
-      "observedAt": "2026-12-12T21:22:34Z",
+      "observedAt": "2026-12-12T21:30:38Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 shared numerator and divisor",
+      "observedAt": "2026-12-12T21:30:45Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle interactive T4 register rematerialization",
+      "observedAt": "2026-12-12T21:30:45Z",
       "status": "RUNNING",
       "superseded": false
     }
