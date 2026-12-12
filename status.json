@@ -1,43 +1,31 @@
 {
-  "acceptedScore": 124826,
+  "acceptedScore": 124825,
   "alerts": [
-    "Verified 124,825 after one audited, Apache-licensed row improvement. Kaggle accepted 124,826.",
-    "A strict lead needs 2,754 further cuts from the verified file. The next automatic submission target is 123,881.",
-    "The first high-prefix practice run tied its baseline. Two follow-ups are scheduled on Kaggle."
+    "Verified 124,824 after one audited, Apache-licensed row improvement. Kaggle accepted 124,825.",
+    "A strict lead needs 2,755 cuts from the verified file. The next automatic submission target is 123,881.",
+    "The grounded Horner benchmark is running. The fanout benchmark is waiting for a GPU slot."
   ],
-  "asOf": "2026-12-12T03:45:27.999065+00:00",
+  "asOf": "2026-12-12T04:44:20.223546+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122072,
+  "leaderScore": 122070,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU paired high-prefix practice",
-      "observedAt": "2026-12-12T03:45:27.999065+00:00",
+      "label": "GPU grounded Horner practice",
+      "observedAt": "2026-12-12T04:42:36.331809Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU distinct-helper practice v2",
+      "observedAt": "2026-12-12T04:42:14.084274Z",
       "status": "UNREPORTED",
       "superseded": false
     },
     {
-      "label": "GPU late-retained high-prefix practice",
-      "observedAt": "2026-12-12T03:45:27.999065+00:00",
-      "status": "UNREPORTED",
-      "superseded": false
-    },
-    {
-      "label": "GPU high-prefix practice",
-      "observedAt": "2026-12-12T03:45:27.999065+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU constructive split scored pilot",
-      "observedAt": "2026-12-12T03:45:27.999065+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU component-scoped practice",
-      "observedAt": "2026-12-12T03:45:27.999065+00:00",
-      "status": "COMPLETE",
+      "label": "GPU fanout practice",
+      "observedAt": "2026-12-12T04:41:17.053581Z",
+      "status": "WAITING_FOR_GPU_SLOT",
       "superseded": false
     }
   ],
@@ -50,6 +38,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T03:45:27.999065+00:00",
-  "verifiedScore": 124825
+  "verifiedAt": "2026-12-12T04:44:20.223546+00:00",
+  "verifiedScore": 124824
 }
