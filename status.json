@@ -1,13 +1,13 @@
 {
-  "acceptedScore": 124824,
+  "acceptedScore": 124801,
   "alerts": [
-    "Verified 124,805 after 18 cuts across 13 puzzles this cycle. Kaggle accepted 124,824.",
-    "924 cuts to the next submission checkpoint. 2,764 cuts for a strict first-place lead.",
-    "Eight GPU practice variants tied the reference. Three admitted accelerator jobs have yet to report runtime."
+    "Kaggle accepted 124,801 at rank #1,348, 23 instructions below the previous submission.",
+    "920 cuts to the next submission checkpoint. 2,762 cuts for a strict first-place lead.",
+    "Three admitted accelerator jobs have yet to report runtime."
   ],
-  "asOf": "2026-12-12T18:20:11Z",
+  "asOf": "2026-12-12T18:49:19Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122042,
+  "leaderScore": 122040,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -62,6 +62,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T18:12:01Z",
-  "verifiedScore": 124805
+  "verifiedAt": "2026-12-12T18:49:19Z",
+  "verifiedScore": 124801
 }
