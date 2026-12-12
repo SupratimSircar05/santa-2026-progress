@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124801,
   "alerts": [
-    "Kaggle accepted 124,801. The independently verified portfolio is 124,798.",
-    "917 cuts to the next checkpoint and 2,761 cuts for a strict first-place lead.",
-    "Directed Steiner tied practice at 30,143. The quotient rewrite is running on a Colab T4."
+    "Verified portfolio 124,798. Kaggle accepted 124,801.",
+    "917 cuts to checkpoint 123,881. Live leader 122,026; a strict lead needs 2,773 cuts.",
+    "Quotient rewrite held at 30,143 on practice. The normalized frontier is running on a physical Colab T4."
   ],
-  "asOf": "2026-12-12T19:49:19Z",
+  "asOf": "2026-12-12T20:02:59Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122038,
+  "leaderScore": 122026,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -60,7 +60,13 @@
     },
     {
       "label": "Colab T4 quotient rewrite",
-      "observedAt": "2026-12-12T19:49:19Z",
+      "observedAt": "2026-12-12T20:02:59Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 normalized frontier",
+      "observedAt": "2026-12-12T20:02:59Z",
       "status": "RUNNING",
       "superseded": false
     }
