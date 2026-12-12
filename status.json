@@ -3,9 +3,9 @@
   "alerts": [
     "Verified portfolio 124,797. Kaggle accepted 124,801.",
     "916 cuts to checkpoint 123,881. Live leader 122,025; a strict lead needs 2,773 cuts.",
-    "The full quotient search completed both practice repeats at 30,143. Product reassociation is the next experiment."
+    "The product-reassociation and full quotient T4 runs each held 30,143 on both practice repeats."
   ],
-  "asOf": "2026-12-12T20:09:01Z",
+  "asOf": "2026-12-12T20:17:37Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122025,
   "nextCheckpoint": 123881,
@@ -73,6 +73,12 @@
     {
       "label": "Colab T4 full quotient search",
       "observedAt": "2026-12-12T20:09:01Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 product reassociation",
+      "observedAt": "2026-12-12T20:17:37Z",
       "status": "COMPLETE",
       "superseded": false
     }
