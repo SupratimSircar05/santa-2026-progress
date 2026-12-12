@@ -3,11 +3,11 @@
   "alerts": [
     "Kaggle accepted 124,795. Both exact checkers replayed all 1,000 puzzles with zero dead writes.",
     "914 cuts to checkpoint 123,881. First place is 121,920. A strict lead needs 2,876 cuts.",
-    "Kaggle rebuild lanes reached 86 of 200 practice puzzles per lane. The provisional portfolio saves three writes, including one from the two-owner treatment.",
-    "The earlier shared-helper benchmark saved 65 and 60 practice instructions before qualification. Its timeouts and differing repeat outputs blocked scored transfer. A fixed-work version is running on Colab T4.",
-    "Both finished register-splice variants tied their 30,112 diagnostic control with exact repeated tapes."
+    "Kaggle rebuild lanes have passed 95 of 200 practice puzzles each. Five provisional cuts replayed at 30,135. The complete archive is pending.",
+    "Colab fixed-work T4 passed 12 hardware fixtures and reached 50 of 200 puzzles in its first repeat. Its scored test is staged behind the practice checks.",
+    "Kaggle admitted a separate private offset-and-divisor T4 batch. It is running. Device and benchmark outputs are pending."
   ],
-  "asOf": "2026-12-12T22:30:55Z",
+  "asOf": "2026-12-12T22:36:25Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121920,
   "nextCheckpoint": 123881,
@@ -128,7 +128,7 @@
     },
     {
       "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T22:30:18Z",
+      "observedAt": "2026-12-12T22:35:53Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -152,7 +152,13 @@
     },
     {
       "label": "Colab T4 fixed-work rebuild",
-      "observedAt": "2026-12-12T22:30:43Z",
+      "observedAt": "2026-12-12T22:35:23Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 offset-and-divisor batch",
+      "observedAt": "2026-12-12T22:34:58Z",
       "status": "RUNNING",
       "superseded": false
     }
