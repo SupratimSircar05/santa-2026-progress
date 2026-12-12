@@ -2,20 +2,37 @@
   "acceptedScore": 124795,
   "alerts": [
     "Kaggle accepted 124,795. First place is 121,914. A strict lead needs 2,882 cuts.",
-    "Practice improved to 30,128 after two exact replays. Mixed saved six writes, Independent five and Shared one.",
-    "The 50-puzzle scored pilot is running on two Tesla T4 GPUs. Seven rows were present at the first dashboard check.",
-    "The bounded singleton test saved 16 and 14 practice writes. Timeouts and different outputs held scored transfer.",
-    "The persistent CUDA notebook awaits a reported Kaggle runtime. The corrected overlapping-target benchmark is running on Colab T4."
+    "Practice is 30,128 after a 12-write improvement, with both exact referees passing 200 of 200.",
+    "The 50-puzzle scored pilot passed both exact referees at 7,550. The paired arms saved zero scored writes.",
+    "The Colab overlap test tied its practice control. Colab disconnected during reroot startup. The exact benchmark was moved to Kaggle."
   ],
-  "asOf": "2026-12-12T23:20:29Z",
+  "asOf": "2026-12-12T23:35:11Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 dependency reversal benchmark",
+      "observedAt": "2026-12-12T23:35:11Z",
+      "status": "STARTING",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 scored owner-rebuild pilot",
-      "observedAt": "2026-12-12T23:19:30.135812+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T23:35:11Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 overlapping target groups",
+      "observedAt": "2026-12-12T23:35:11Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 dependency reversal benchmark",
+      "observedAt": "2026-12-12T23:35:11Z",
+      "status": "DISCONNECTED",
       "superseded": false
     },
     {
@@ -34,12 +51,6 @@
       "label": "Kaggle T4 bounded singleton order",
       "observedAt": "2026-12-12T23:13:39Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 overlapping target groups",
-      "observedAt": "2026-12-12T23:17:42Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
