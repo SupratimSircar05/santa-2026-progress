@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124795,
   "alerts": [
-    "Kaggle accepted 124,795. Both exact referees replayed all 1,000 puzzles with zero dead writes.",
-    "914 cuts to checkpoint 123,881. Live leader 121,924. A strict lead needs 2,872 cuts.",
-    "Kaggle dual T4 reduced practice from 30,141 to 30,140 in both exact repeats. The completed editor was released after archiving.",
-    "The original shared numerator and divisor search held 30,141. Colab is now testing a wider pair search.",
-    "The locked 50-puzzle Kaggle pilot held at 7,550 in both exact repeats. The scored portfolio remains 124,795."
+    "Kaggle accepted 124,795. Both exact checkers replayed all 1,000 puzzles with zero dead writes.",
+    "914 cuts to checkpoint 123,881. First place is 121,924. A strict lead needs 2,872 cuts.",
+    "Verified practice remains 30,140. The wider paired search completed both repeats without a new exact match.",
+    "Two Kaggle T4s are testing deeper rebuild strategies. A Colab T4 is repeating the strongest archived practice solver on the current baseline.",
+    "The archived solver offers 28 diagnostic cuts. Those tapes remain outside the practice portfolio while the matched repeat runs."
   ],
-  "asOf": "2026-12-12T21:47:24Z",
+  "asOf": "2026-12-12T22:00:22Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121924,
   "nextCheckpoint": 123881,
@@ -116,14 +116,26 @@
     },
     {
       "label": "Colab T4 wider paired arithmetic search",
-      "observedAt": "2026-12-12T21:45:08Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T21:52:05Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "Kaggle T4 50-puzzle scored pilot",
       "observedAt": "2026-12-12T21:47:24Z",
       "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle dual-T4 deeper rebuilds",
+      "observedAt": "2026-12-12T21:57:08Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 shared-helper repeat",
+      "observedAt": "2026-12-12T21:59:42Z",
+      "status": "RUNNING",
       "superseded": false
     }
   ],
