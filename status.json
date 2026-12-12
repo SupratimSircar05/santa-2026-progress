@@ -5,11 +5,17 @@
     "Kaggle accepted 124,831. A strict lead requires 2,747 more cuts from the verified file.",
     "Paired-retirement T4 test saved zero. Practice best is 30,161."
   ],
-  "asOf": "2026-12-12T01:09:12.795356+00:00",
+  "asOf": "2026-12-12T01:11:21.870921+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122080,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "GPU affine cohort shear",
+      "observedAt": "2026-12-12T01:11:21.870921+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
     {
       "label": "GPU triad retirement",
       "observedAt": "2026-12-12T01:09:12.795356+00:00",
