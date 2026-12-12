@@ -1,20 +1,38 @@
 {
   "acceptedScore": 124795,
   "alerts": [
-    "Kaggle accepted 124,795. First place is 121,914. A strict lead needs 2,882 cuts.",
-    "Practice is 30,128 after a 12-write improvement, with both exact referees passing 200 of 200.",
-    "The 50-puzzle scored pilot passed both exact referees at 7,550. The paired arms saved zero scored writes.",
-    "The Colab overlap test tied its practice control. The reroot benchmark recovered from Colab\u2019s disconnect and passed its startup fixture on two Kaggle T4 GPUs."
+    "Both exact referees validated 124,794 locally. The authored scored_0454 cut reduced 195 instructions to 194.",
+    "Kaggle accepted 124,795. First place is 121,914. A strict lead from the verified local file needs 2,881 more cuts.",
+    "The persistent CUDA practice repeats reached 30,112 and 30,109. Timeouts and repeat differences held qualification.",
+    "The dependency-reversal test is running on two Kaggle T4s. The stratified beam test was admitted on Kaggle after Colab failed to reconnect."
   ],
-  "asOf": "2026-12-12T23:36:42Z",
+  "asOf": "2026-12-12T23:50:51Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 stratified beam practice",
+      "observedAt": "2026-12-12T23:50:51Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 dependency reversal benchmark",
-      "observedAt": "2026-12-12T23:36:05.954972+00:00",
+      "observedAt": "2026-12-12T23:50:51Z",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 persistent CUDA worker",
+      "observedAt": "2026-12-12T23:50:51Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 stratified beam practice",
+      "observedAt": "2026-12-12T23:50:51Z",
+      "status": "CONNECTION_UNAVAILABLE",
       "superseded": false
     },
     {
@@ -33,12 +51,6 @@
       "label": "Colab T4 dependency reversal benchmark",
       "observedAt": "2026-12-12T23:35:11Z",
       "status": "DISCONNECTED",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 persistent CUDA worker",
-      "observedAt": "2026-12-12T23:15:58Z",
-      "status": "UNREPORTED",
       "superseded": false
     },
     {
@@ -123,6 +135,6 @@
     "standalone": 30130
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T21:24:08Z",
-  "verifiedScore": 124795
+  "verifiedAt": "2026-12-12T23:50:51Z",
+  "verifiedScore": 124794
 }
