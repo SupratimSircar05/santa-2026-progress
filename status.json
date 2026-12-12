@@ -2,37 +2,44 @@
   "acceptedScore": 124795,
   "alerts": [
     "Kaggle accepted 124,795. First place is 121,914. A strict lead needs 2,882 cuts.",
-    "Two-owner T4 benchmark reached 189 and 188 of 200 rows. Eleven provisional practice cuts passed both exact checkers.",
-    "Colab is testing overlapping target groups. Kaggle is running the bounded singleton test and accepted the persistent CUDA notebook.",
-    "Register-width recovery repeated 30,140 with no new cuts. The current practice store remains 30,140."
+    "Practice improved to 30,128 after two exact replays. Mixed saved six writes, Independent five and Shared one.",
+    "The strongest owner rebuild qualified for the 50-puzzle scored pilot. The private T4 editor is starting.",
+    "The bounded singleton test saved 16 and 14 practice writes. Timeouts and different outputs held scored transfer.",
+    "The persistent CUDA notebook is saved on Kaggle. Colab overlap reached its physical fixture and is in recovery."
   ],
-  "asOf": "2026-12-12T23:12:17Z",
+  "asOf": "2026-12-12T23:17:20Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 scored owner-rebuild pilot",
+      "observedAt": "2026-12-12T23:17:20Z",
+      "status": "STARTING",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 persistent CUDA worker",
-      "observedAt": "2026-12-12T23:12:17Z",
+      "observedAt": "2026-12-12T23:15:58Z",
       "status": "UNREPORTED",
       "superseded": false
     },
     {
-      "label": "Colab T4 overlapping target groups",
-      "observedAt": "2026-12-12T23:11:12Z",
-      "status": "RUNNING",
+      "label": "Kaggle T4 two-owner rebuild grid",
+      "observedAt": "2026-12-12T23:14:06.355791+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "Kaggle T4 bounded singleton order",
-      "observedAt": "2026-12-12T23:12:17Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T23:13:39Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "Kaggle T4 two-owner rebuild grid",
-      "observedAt": "2026-12-12T23:08:21Z",
-      "status": "RUNNING",
+      "label": "Colab T4 overlapping target groups",
+      "observedAt": "2026-12-12T23:17:20Z",
+      "status": "RECOVERY",
       "superseded": false
     },
     {
@@ -94,21 +101,15 @@
       "observedAt": "2026-12-12T20:02:59Z",
       "status": "COMPLETE",
       "superseded": false
-    },
-    {
-      "label": "Colab T4 normalized frontier",
-      "observedAt": "2026-12-12T20:09:01Z",
-      "status": "COMPLETE",
-      "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T21:36:38.205396+00:00",
-    "delta": -1,
-    "portfolio": 30140,
-    "priorPortfolio": 30141,
-    "standalone": 30140
+    "confirmedAt": "2026-12-12T23:15:36Z",
+    "delta": -12,
+    "portfolio": 30128,
+    "priorPortfolio": 30140,
+    "standalone": 30130
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T21:24:08Z",
