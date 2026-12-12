@@ -1,30 +1,49 @@
 {
   "acceptedScore": 124824,
   "alerts": [
-    "Kaggle accepted 124,824 at rank 1,275. Submission 59733469.",
-    "A strict lead needs 2,757 cuts. The next automatic submission target is 123,881."
+    "Kaggle accepted 124,824. A strict lead needs 2,757 cuts.",
+    "Grounded Horner finished without improving the verified 30,143 practice portfolio.",
+    "Boxes is waiting for Kaggle accelerator slots for the one-tail GPU run and typed TPU recovery."
   ],
-  "asOf": "2026-12-12T04:57:36Z",
+  "asOf": "2026-12-12T05:05:29Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122068,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "GPU grounded Horner practice",
-      "observedAt": "2026-12-12T04:42:36.331809Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T04:59:49.596063+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU distinct-helper practice v2",
-      "observedAt": "2026-12-12T04:42:14.084274Z",
+      "observedAt": "2026-12-12T05:05:29Z",
       "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "GPU fanout practice",
-      "observedAt": "2026-12-12T04:41:17.053581Z",
+      "observedAt": "2026-12-12T05:05:29Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "GPU fanout one-tail practice",
+      "observedAt": "2026-12-12T05:05:29Z",
       "status": "WAITING_FOR_GPU_SLOT",
+      "superseded": false
+    },
+    {
+      "label": "TPU mixed-radix practice v2",
+      "observedAt": "2026-12-12T05:05:29Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "TPU uint32 recovery",
+      "observedAt": "2026-12-12T05:02:40Z",
+      "status": "WAITING_FOR_TPU_SLOT",
       "superseded": false
     }
   ],
