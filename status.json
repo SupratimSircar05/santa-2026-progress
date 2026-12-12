@@ -3,11 +3,11 @@
   "alerts": [
     "Kaggle accepted 124,795. Both exact checkers replayed all 1,000 puzzles with zero dead writes.",
     "914 cuts to checkpoint 123,881. First place is 121,920. A strict lead needs 2,876 cuts.",
-    "Both Kaggle rebuild lanes reached 75 of 200 practice puzzles. The provisional portfolio saves three writes. One came from the two-owner treatment.",
-    "The completed Colab shared-helper benchmark saved 65 and 60 practice instructions. Its timeouts and differing repeat outputs blocked scored transfer.",
-    "Literal register splicing tied its 30,112 diagnostic control in both repeats. Colab started a matched benchmark that can build one missing value."
+    "Kaggle rebuild lanes reached 86 of 200 practice puzzles per lane. The provisional portfolio saves three writes, including one from the two-owner treatment.",
+    "The earlier shared-helper benchmark saved 65 and 60 practice instructions before qualification. Its timeouts and differing repeat outputs blocked scored transfer. A fixed-work version is running on Colab T4.",
+    "Both finished register-splice variants tied their 30,112 diagnostic control with exact repeated tapes."
   ],
-  "asOf": "2026-12-12T22:27:20Z",
+  "asOf": "2026-12-12T22:30:55Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121920,
   "nextCheckpoint": 123881,
@@ -128,7 +128,7 @@
     },
     {
       "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T22:26:30Z",
+      "observedAt": "2026-12-12T22:30:18Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -146,7 +146,13 @@
     },
     {
       "label": "Colab T4 one-write splice",
-      "observedAt": "2026-12-12T22:27:04Z",
+      "observedAt": "2026-12-12T22:29:43Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 fixed-work rebuild",
+      "observedAt": "2026-12-12T22:30:43Z",
       "status": "RUNNING",
       "superseded": false
     }
