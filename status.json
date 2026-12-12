@@ -2,10 +2,10 @@
   "acceptedScore": 124824,
   "alerts": [
     "Kaggle accepted 124,824. A strict lead needs 2,757 cuts.",
-    "Grounded Horner finished without improving the verified 30,143 practice portfolio.",
-    "Boxes is waiting for Kaggle accelerator slots for the one-tail GPU run and typed TPU recovery."
+    "The balanced GPU and repaired TPU queues are waiting for Kaggle capacity.",
+    "The one-tail watcher is checking the same notebook version after an uncertain reply."
   ],
-  "asOf": "2026-12-12T05:05:29Z",
+  "asOf": "2026-12-12T05:25:27Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122068,
   "nextCheckpoint": 123881,
@@ -30,8 +30,8 @@
     },
     {
       "label": "GPU fanout one-tail practice",
-      "observedAt": "2026-12-12T05:05:29Z",
-      "status": "WAITING_FOR_GPU_SLOT",
+      "observedAt": "2026-12-12T05:25:27Z",
+      "status": "WAITING_FOR_V2",
       "superseded": false
     },
     {
@@ -44,6 +44,12 @@
       "label": "TPU uint32 recovery",
       "observedAt": "2026-12-12T05:02:40Z",
       "status": "WAITING_FOR_TPU_SLOT",
+      "superseded": false
+    },
+    {
+      "label": "GPU balanced two-branch practice",
+      "observedAt": "2026-12-12T05:25:27Z",
+      "status": "WAITING_FOR_GPU_SLOT",
       "superseded": false
     }
   ],
