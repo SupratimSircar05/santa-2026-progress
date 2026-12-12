@@ -3,40 +3,46 @@
   "alerts": [
     "Both exact referees verified 124,826 instructions across 1,000 puzzles.",
     "Kaggle accepted 124,831. A strict lead requires 2,747 more cuts from the verified file.",
-    "Triad and shear each held the 30,161 practice score. Crossed-spine practice testing is running."
+    "Crossed spines saved zero in practice. The hub-first CUDA header was fixed and the new T4 run is active."
   ],
-  "asOf": "2026-12-12T01:19:44.747068+00:00",
+  "asOf": "2026-12-12T01:32:19.129920+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122080,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU crossed spines",
-      "observedAt": "2026-12-12T01:19:44.747068+00:00",
+      "label": "GPU hub-first strands, fixed",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
       "status": "RUNNING",
       "superseded": false
     },
     {
+      "label": "GPU hub-first strands, original",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
+      "status": "ERROR",
+      "superseded": true
+    },
+    {
+      "label": "GPU crossed spines",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
       "label": "GPU affine cohort shear",
-      "observedAt": "2026-12-12T01:19:44.747068+00:00",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU triad retirement",
-      "observedAt": "2026-12-12T01:19:44.747068+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU paired retirement",
-      "observedAt": "2026-12-12T01:19:44.747068+00:00",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "TPU mixed-radix practice",
-      "observedAt": "2026-12-12T01:19:44.747068+00:00",
+      "observedAt": "2026-12-12T01:32:19.129920+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
