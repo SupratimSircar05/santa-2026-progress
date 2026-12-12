@@ -1,65 +1,65 @@
 {
   "acceptedScore": 124826,
   "alerts": [
-    "Kaggle accepted 124,826 instructions. Both exact referees verified all 1,000 puzzles.",
-    "A strict lead requires 2,755 more instruction cuts.",
-    "Shared-recipe rebuild is running on Kaggle GPU against the 30,161 practice portfolio."
+    "Kaggle accepted 124,826. A strict lead needs 2,755 more verified instruction cuts.",
+    "Practice improved to 30,160. The 50-puzzle scored pilot replayed at its 7,555 baseline.",
+    "Two low-layer CUDA trials are testing ways to cut the shared arithmetic basis."
   ],
-  "asOf": "2026-12-12T02:19:41.804217+00:00",
+  "asOf": "2026-12-12T02:49:23.979789+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122072,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU medium-layer rebuild",
-      "observedAt": "2026-12-12T02:19:41.804217+00:00",
+      "label": "GPU low-basis 12-bit",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "RUNNING",
       "superseded": false
     },
     {
-      "label": "GPU unlocked anchors",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
+      "label": "GPU low-basis 20-bit",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU exit-order frontier",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU asymmetric tail seeds",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
+      "label": "GPU promoted separators",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU hub-first strands, fixed",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
+      "label": "GPU two-helper singleton",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU crossed spines",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU affine cohort shear",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
+      "label": "GPU medium-layer scored pilot",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "TPU mixed-radix practice",
-      "observedAt": "2026-12-12T02:01:29.711549+00:00",
+      "observedAt": "2026-12-12T02:49:23.979789+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T00:34:07.487735+00:00",
-    "delta": -2,
-    "portfolio": 30161,
-    "priorPortfolio": 30163,
-    "standalone": 30161
+    "confirmedAt": "2026-12-12T02:28:25.790153+00:00",
+    "delta": -1,
+    "portfolio": 30160,
+    "priorPortfolio": 30161,
+    "standalone": 30160
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T01:09:12.795356+00:00",
