@@ -1,13 +1,12 @@
 {
-  "acceptedScore": 124825,
+  "acceptedScore": 124824,
   "alerts": [
-    "Verified 124,824 after one audited, Apache-licensed row improvement. Kaggle accepted 124,825.",
-    "A strict lead needs 2,755 cuts from the verified file. The next automatic submission target is 123,881.",
-    "The grounded Horner benchmark is running. The fanout benchmark is waiting for a GPU slot."
+    "Kaggle accepted 124,824 at rank 1,275. Submission 59733469.",
+    "A strict lead needs 2,757 cuts. The next automatic submission target is 123,881."
   ],
-  "asOf": "2026-12-12T04:44:20.223546+00:00",
+  "asOf": "2026-12-12T04:57:36Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122070,
+  "leaderScore": 122068,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
