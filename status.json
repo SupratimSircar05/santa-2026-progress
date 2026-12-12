@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124801,
   "alerts": [
-    "Kaggle accepted 124,801 at rank #1,348, 23 instructions below the previous submission.",
-    "920 cuts to the next submission checkpoint. 2,762 cuts for a strict first-place lead.",
-    "Three admitted accelerator jobs have yet to report runtime."
+    "Verified 124,798 after three licensed cuts. Kaggle accepted 124,801.",
+    "917 cuts to the next checkpoint and 2,761 cuts for a strict first-place lead.",
+    "A directed Steiner experiment is running on a physical Colab T4."
   ],
-  "asOf": "2026-12-12T18:49:19Z",
+  "asOf": "2026-12-12T19:39:13Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122040,
+  "leaderScore": 122038,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -51,6 +51,12 @@
       "observedAt": "2026-12-12T18:20:11Z",
       "status": "UNREPORTED",
       "superseded": false
+    },
+    {
+      "label": "Colab T4 directed Steiner",
+      "observedAt": "2026-12-12T19:39:13Z",
+      "status": "RUNNING",
+      "superseded": false
     }
   ],
   "practice": {
@@ -62,6 +68,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T18:49:19Z",
-  "verifiedScore": 124801
+  "verifiedAt": "2026-12-12T19:39:13Z",
+  "verifiedScore": 124798
 }
