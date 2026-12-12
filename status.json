@@ -2,13 +2,13 @@
   "acceptedScore": 124795,
   "alerts": [
     "Kaggle accepted 124,795. Both exact referees replayed all 1,000 puzzles with zero dead writes.",
-    "914 cuts to checkpoint 123,881. Live leader 121,940. A strict lead needs 2,856 cuts.",
-    "Expanded orientation and four-write exchange finished both practice repeats. The best practice portfolio remains 30,141.",
-    "Colab T4 is testing the shared numerator and divisor. A separate Kaggle T4 editor is testing register rematerialization."
+    "914 cuts to checkpoint 123,881. Live leader 121,924. A strict lead needs 2,872 cuts.",
+    "Kaggle dual T4 reduced practice from 30,141 to 30,140 in both exact repeats. The completed editor was released after archiving.",
+    "Colab T4 continues the shared numerator and divisor test. The one-instruction practice gain qualifies a locked scored pilot."
   ],
-  "asOf": "2026-12-12T21:33:02Z",
+  "asOf": "2026-12-12T21:36:45Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121940,
+  "leaderScore": 121924,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -109,18 +109,18 @@
     },
     {
       "label": "Kaggle interactive T4 register rematerialization",
-      "observedAt": "2026-12-12T21:30:45Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T21:35:53Z",
+      "status": "COMPLETE",
       "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T21:13:10Z",
-    "delta": -2,
-    "portfolio": 30141,
-    "priorPortfolio": 30143,
-    "standalone": 30141
+    "confirmedAt": "2026-12-12T21:36:38.205396+00:00",
+    "delta": -1,
+    "portfolio": 30140,
+    "priorPortfolio": 30141,
+    "standalone": 30140
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T21:24:08Z",
