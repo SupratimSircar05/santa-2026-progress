@@ -1,54 +1,54 @@
 {
   "acceptedScore": 124824,
   "alerts": [
-    "Verified 124,809 after 14 cuts across nine puzzles. Kaggle accepted 124,824.",
-    "The next submission checkpoint is 123,881. A strict first-place lead needs 2,768 more cuts from the verified score.",
-    "Five GPU practice variants tied the reference. Unequal-tail GPU test is running. TPU runtime has yet to report."
+    "Verified 124,805 after 18 cuts across 13 puzzles this cycle. Kaggle accepted 124,824.",
+    "924 cuts to the next submission checkpoint. 2,764 cuts for a strict first-place lead.",
+    "Eight GPU practice variants tied the reference. Three admitted accelerator jobs have yet to report runtime."
   ],
-  "asOf": "2026-12-12T17:56:38Z",
+  "asOf": "2026-12-12T18:20:11Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122042,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU balanced two-branch practice",
-      "observedAt": "2026-12-12T17:56:38Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU paired recipe practice",
-      "observedAt": "2026-12-12T17:56:38Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU fanout practice",
-      "observedAt": "2026-12-12T17:56:38Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU residual join practice",
-      "observedAt": "2026-12-12T17:56:38Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
       "label": "GPU shared stem with two long tails",
-      "observedAt": "2026-12-12T17:56:38Z",
+      "observedAt": "2026-12-12T18:20:11Z",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU shared stem with unequal tails",
-      "observedAt": "2026-12-12T17:56:38Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T18:20:11Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU conditional leaf practice",
+      "observedAt": "2026-12-12T18:20:11Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU six-form conditional practice",
+      "observedAt": "2026-12-12T18:20:11Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU two-write conditional donor practice",
+      "observedAt": "2026-12-12T18:20:11Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "GPU diverse anchor-bank practice",
+      "observedAt": "2026-12-12T18:20:11Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "TPU uint32 recovery",
-      "observedAt": "2026-12-12T17:56:38Z",
+      "observedAt": "2026-12-12T18:20:11Z",
       "status": "UNREPORTED",
       "superseded": false
     }
@@ -62,6 +62,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T17:50:38Z",
-  "verifiedScore": 124809
+  "verifiedAt": "2026-12-12T18:12:01Z",
+  "verifiedScore": 124805
 }
