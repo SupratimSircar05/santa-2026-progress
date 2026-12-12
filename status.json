@@ -1,35 +1,29 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Exact referees validated 124,829 for all 1,000 scored puzzles.",
-    "Strict first place needs 2,748 more cuts.",
-    "The wider seed pool produced four shorter arithmetic drafts. Neither selected draft fit within 48 registers."
+    "Exact referees validated 124,828 across all 1,000 scored puzzles.",
+    "Strict first place needs 2,747 more cuts.",
+    "Two T4 tests are running. Leaderboard submission 124,831 is complete."
   ],
-  "asOf": "2026-12-11T23:57:03.046631+00:00",
+  "asOf": "2026-12-12T00:12:07.469149+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "GPU connected repair beam",
+      "observedAt": "2026-12-12T00:12:07.469149+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU schedule-first candidate selection",
+      "observedAt": "2026-12-12T00:12:07.469149+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
       "label": "GPU shared-path seed pool",
-      "observedAt": "2026-12-11T23:57:03.046631+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU register scheduling recovery",
-      "observedAt": "2026-12-11T23:57:03.046631+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU shared-path reversal",
-      "observedAt": "2026-12-11T23:57:03.046631+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU probe dominance",
       "observedAt": "2026-12-11T23:57:03.046631+00:00",
       "status": "COMPLETE",
       "superseded": false
@@ -50,6 +44,6 @@
     "standalone": 30163
   },
   "schema": 1,
-  "verifiedAt": "2026-12-11T22:36:25.992271+00:00",
-  "verifiedScore": 124829
+  "verifiedAt": "2026-12-12T00:07:59.608907+00:00",
+  "verifiedScore": 124828
 }
