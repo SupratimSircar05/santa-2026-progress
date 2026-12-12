@@ -1,11 +1,11 @@
 {
   "acceptedScore": 124801,
   "alerts": [
-    "Verified portfolio 124,797. Kaggle accepted 124,801.",
-    "916 cuts to checkpoint 123,881. Live leader 122,025; a strict lead needs 2,773 cuts.",
-    "The product-reassociation and full quotient T4 runs each held 30,143 on both practice repeats."
+    "Verified 124,795 after two licensed cuts. Kaggle accepted 124,801.",
+    "914 cuts to checkpoint 123,881. Live leader 122,025; strict lead needs 2,771 cuts.",
+    "Factored-offset practice testing is running on a physical Colab T4."
   ],
-  "asOf": "2026-12-12T20:17:37Z",
+  "asOf": "2026-12-12T20:31:08Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122025,
   "nextCheckpoint": 123881,
@@ -81,6 +81,12 @@
       "observedAt": "2026-12-12T20:17:37Z",
       "status": "COMPLETE",
       "superseded": false
+    },
+    {
+      "label": "Colab T4 factored offset",
+      "observedAt": "2026-12-12T20:31:08Z",
+      "status": "RUNNING",
+      "superseded": false
     }
   ],
   "practice": {
@@ -92,6 +98,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T20:09:01Z",
-  "verifiedScore": 124797
+  "verifiedAt": "2026-12-12T20:31:08Z",
+  "verifiedScore": 124795
 }
