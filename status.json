@@ -1,15 +1,27 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Kaggle accepted one submission at 124,831. Exact replay verifies 124,828 across all 1,000 puzzles.",
-    "Both T4 benchmarks completed, with no cuts on the 30,163-step practice portfolio.",
-    "Strict first place needs 2,747 more cuts. Next submission checkpoint is 123,881."
+    "Two new T4 benchmarks are running on the locked 200-puzzle practice set.",
+    "The best verified portfolio is 124,828. Kaggle accepted 124,831.",
+    "Strict first place needs 2,747 more cuts. Next upload checkpoint is 123,881."
   ],
-  "asOf": "2026-12-12T00:17:41.417967+00:00",
+  "asOf": "2026-12-12T00:23:50.349729+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "GPU two-instruction continuations",
+      "observedAt": "2026-12-12T00:23:50.349729+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU shared intermediate endpoints",
+      "observedAt": "2026-12-12T00:23:50.349729+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
     {
       "label": "GPU connected repair beam",
       "observedAt": "2026-12-12T00:17:41.417967+00:00",
@@ -19,12 +31,6 @@
     {
       "label": "GPU schedule-first candidate selection",
       "observedAt": "2026-12-12T00:17:41.417967+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU shared-path seed pool",
-      "observedAt": "2026-12-11T23:57:03.046631+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
