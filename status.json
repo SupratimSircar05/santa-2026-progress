@@ -1,42 +1,42 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Exact replay confirms 124,827 across all 1,000 scored puzzles.",
-    "Kaggle accepted 124,831. A strict lead requires 2,746 more cuts.",
-    "Practice best is 30,161. Both 50-puzzle scored pilots saved zero instructions."
+    "Both exact referees verified 124,826 instructions across 1,000 puzzles.",
+    "Kaggle accepted 124,831. A strict lead requires 2,747 more cuts from the verified file.",
+    "Paired-retirement T4 test saved zero. Practice best is 30,161."
   ],
-  "asOf": "2026-12-12T00:45:12.155518+00:00",
+  "asOf": "2026-12-12T01:09:12.795356+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122082,
+  "leaderScore": 122080,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU expanded anchor bank",
-      "observedAt": "2026-12-12T00:41:00.128581+00:00",
+      "label": "GPU triad retirement",
+      "observedAt": "2026-12-12T01:09:12.795356+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU paired retirement",
+      "observedAt": "2026-12-12T01:09:12.795356+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU Independent scored pilot",
-      "observedAt": "2026-12-12T00:41:00.128581+00:00",
+      "observedAt": "2026-12-12T01:09:12.795356+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU stratified scored pilot",
-      "observedAt": "2026-12-12T00:41:00.128581+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU combined interior continuation",
-      "observedAt": "2026-12-12T00:41:00.128581+00:00",
+      "observedAt": "2026-12-12T01:09:12.795356+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "TPU mixed-radix practice",
-      "observedAt": "2026-12-12T00:41:00.128581+00:00",
+      "observedAt": "2026-12-12T01:09:12.795356+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
@@ -50,6 +50,6 @@
     "standalone": 30161
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T00:44:31.463193+00:00",
-  "verifiedScore": 124827
+  "verifiedAt": "2026-12-12T01:09:12.795356+00:00",
+  "verifiedScore": 124826
 }
