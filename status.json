@@ -1,42 +1,42 @@
 {
   "acceptedScore": 124826,
   "alerts": [
-    "Kaggle accepted 124,826. A strict lead needs 2,755 more verified cuts.",
-    "Split CUDA saved 14 instructions across 12 practice puzzles. Both exact repeats finished at 30,143.",
-    "The same solver is running the 50-puzzle scored trial. A separate high-prefix practice job is scheduled."
+    "Verified 124,825 after one audited, Apache-licensed row improvement. Kaggle accepted 124,826.",
+    "A strict lead needs 2,754 further cuts from the verified file. The next automatic submission target is 123,881.",
+    "The first high-prefix practice run tied its baseline. Two follow-ups are scheduled on Kaggle."
   ],
-  "asOf": "2026-12-12T03:33:07.663715+00:00",
+  "asOf": "2026-12-12T03:45:27.999065+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122072,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU constructive split scored pilot",
-      "observedAt": "2026-12-12T03:33:07.663715+00:00",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "GPU high-prefix practice",
-      "observedAt": "2026-12-12T03:33:07.663715+00:00",
+      "label": "GPU paired high-prefix practice",
+      "observedAt": "2026-12-12T03:45:27.999065+00:00",
       "status": "UNREPORTED",
       "superseded": false
     },
     {
-      "label": "GPU constructive split practice",
-      "observedAt": "2026-12-12T03:33:07.663715+00:00",
+      "label": "GPU late-retained high-prefix practice",
+      "observedAt": "2026-12-12T03:45:27.999065+00:00",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "GPU high-prefix practice",
+      "observedAt": "2026-12-12T03:45:27.999065+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU high-prefix physical witness",
-      "observedAt": "2026-12-12T03:33:07.663715+00:00",
+      "label": "GPU constructive split scored pilot",
+      "observedAt": "2026-12-12T03:45:27.999065+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU low-basis scored pilot",
-      "observedAt": "2026-12-12T03:33:07.663715+00:00",
+      "label": "GPU component-scoped practice",
+      "observedAt": "2026-12-12T03:45:27.999065+00:00",
       "status": "COMPLETE",
       "superseded": false
     }
@@ -50,6 +50,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T01:09:12.795356+00:00",
-  "verifiedScore": 124826
+  "verifiedAt": "2026-12-12T03:45:27.999065+00:00",
+  "verifiedScore": 124825
 }
