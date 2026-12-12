@@ -1,15 +1,21 @@
 {
-  "acceptedScore": 124831,
+  "acceptedScore": 124826,
   "alerts": [
-    "Both exact referees verified 124,826 instructions across 1,000 puzzles.",
-    "Kaggle accepted 124,831. A strict lead now requires 2,749 more verified cuts.",
-    "Unlocked-anchor practice finished at 30,161. A larger shared-recipe rebuild is in development."
+    "Kaggle accepted 124,826 instructions. Both exact referees verified all 1,000 puzzles.",
+    "A strict lead requires 2,755 more instruction cuts.",
+    "Shared-recipe rebuild is running on Kaggle GPU against the 30,161 practice portfolio."
   ],
-  "asOf": "2026-12-12T02:01:29.711549+00:00",
+  "asOf": "2026-12-12T02:19:41.804217+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122078,
+  "leaderScore": 122072,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "GPU medium-layer rebuild",
+      "observedAt": "2026-12-12T02:19:41.804217+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
     {
       "label": "GPU unlocked anchors",
       "observedAt": "2026-12-12T02:01:29.711549+00:00",
