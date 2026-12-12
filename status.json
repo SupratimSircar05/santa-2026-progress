@@ -1,65 +1,59 @@
 {
   "acceptedScore": 124826,
   "alerts": [
-    "Kaggle accepted 124,826. A strict lead needs 2,755 more verified instruction cuts.",
-    "Practice improved to 30,160. The 50-puzzle scored pilot replayed at its 7,555 baseline.",
-    "Two low-layer CUDA trials are testing ways to cut the shared arithmetic basis."
+    "Kaggle accepted 124,826. A strict lead needs 2,755 more verified cuts.",
+    "Practice improved to 30,157. The 50-puzzle scored pilot replayed at 7,555 in both repeats.",
+    "The next constructive CUDA fixture passed software emulation. Its physical compile hit an NVCC error."
   ],
-  "asOf": "2026-12-12T02:49:23.979789+00:00",
+  "asOf": "2026-12-12T03:03:39.891707+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122072,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU low-basis 12-bit",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
-      "status": "RUNNING",
+      "label": "GPU constructive physical smoke",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
+      "status": "ERROR",
+      "superseded": false
+    },
+    {
+      "label": "GPU low-basis scored pilot",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU low-basis 20-bit",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU low-basis 12-bit",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU exit-order frontier",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU promoted separators",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU two-helper singleton",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "GPU medium-layer scored pilot",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "TPU mixed-radix practice",
-      "observedAt": "2026-12-12T02:49:23.979789+00:00",
+      "observedAt": "2026-12-12T03:03:39.891707+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T02:28:25.790153+00:00",
-    "delta": -1,
-    "portfolio": 30160,
-    "priorPortfolio": 30161,
-    "standalone": 30160
+    "confirmedAt": "2026-12-12T02:56:28.465855+00:00",
+    "delta": -3,
+    "portfolio": 30157,
+    "priorPortfolio": 30160,
+    "standalone": 30157
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T01:09:12.795356+00:00",
