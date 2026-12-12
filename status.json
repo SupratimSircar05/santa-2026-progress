@@ -2,10 +2,10 @@
   "acceptedScore": 124824,
   "alerts": [
     "Kaggle accepted 124,824. A strict lead needs 2,763 cuts.",
-    "The balanced GPU and repaired TPU queues are waiting for Kaggle capacity.",
-    "The one-tail watcher is checking the same notebook version after an uncertain reply."
+    "Balanced and residual GPU runs are waiting for Kaggle slots. The scored pilot requires a verified practice win.",
+    "The repaired TPU run is waiting for capacity. The one-tail watcher is reconciling its original request."
   ],
-  "asOf": "2026-12-12T05:28:06Z",
+  "asOf": "2026-12-12T05:36:16Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122062,
   "nextCheckpoint": 123881,
@@ -50,6 +50,18 @@
       "label": "GPU balanced two-branch practice",
       "observedAt": "2026-12-12T05:25:27Z",
       "status": "WAITING_FOR_GPU_SLOT",
+      "superseded": false
+    },
+    {
+      "label": "GPU residual join practice",
+      "observedAt": "2026-12-12T05:36:16Z",
+      "status": "WAITING_FOR_GPU_SLOT",
+      "superseded": false
+    },
+    {
+      "label": "GPU balanced scored pilot",
+      "observedAt": "2026-12-12T05:36:16Z",
+      "status": "WAITING_FOR_SCORED_CAPSULE",
       "superseded": false
     }
   ],
