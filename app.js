@@ -13,7 +13,7 @@ function render(data) {
   $("accepted").textContent = display(data.acceptedScore);
   $("leader").textContent = display(data.leaderScore);
   $("checkpoint").textContent = display(data.nextCheckpoint);
-  const gap = Number.isSafeInteger(data.verifiedScore) && Number.isSafeInteger(data.nextCheckpoint) ? data.verifiedScore - data.nextCheckpoint : null;
+  const gap = data.verifiedScore - data.nextCheckpoint;
   $("remaining").textContent = Number.isSafeInteger(gap) ? Math.max(0, gap).toLocaleString() + " cuts remaining" : "";
   $("auto").textContent = data.autoSubmit === "UNARMED" ? "UNARMED" : "UNKNOWN · review required";
   const practice = data.practice;
@@ -38,7 +38,7 @@ function render(data) {
 async function refresh() {
   if (busy) return; busy = true; $("refresh").disabled = true;
   try {
-    const response = await fetch("status.json?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(12000)});
+    const response = await fetch("https://raw.githubusercontent.com/SupratimSircar05/santa-2026-progress/main/status.json?t=" + Date.now(), {cache:"no-store", signal:AbortSignal.timeout(12000)});
     if (!response.ok) throw new Error("status unavailable");
     const data = await response.json();
     if (data.schema !== 1 || !Number.isFinite(Date.parse(data.asOf))) throw new Error("invalid status");
