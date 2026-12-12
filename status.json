@@ -1,13 +1,14 @@
 {
-  "acceptedScore": 124801,
+  "acceptedScore": 124795,
   "alerts": [
-    "Verified 124,795 after two licensed cuts. Kaggle accepted 124,801.",
-    "914 cuts to checkpoint 123,881. Live leader 122,025; strict lead needs 2,771 cuts.",
-    "Factored-offset practice testing is running on a physical Colab T4."
+    "Kaggle accepted 124,795. Both exact referees replayed all 1,000 puzzles with zero dead writes.",
+    "914 cuts to checkpoint 123,881. Live leader 121,940. A strict lead needs 2,856 cuts.",
+    "The expanded T4 benchmark covered all 211 previously skipped orientations. Practice held at 30,141 in both repeats.",
+    "The four-write exchange is running on Colab T4. Kaggle has yet to report results for the two GPU jobs and one TPU job."
   ],
-  "asOf": "2026-12-12T20:31:08Z",
+  "asOf": "2026-12-12T21:24:08Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122025,
+  "leaderScore": 121940,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -84,20 +85,32 @@
     },
     {
       "label": "Colab T4 factored offset",
-      "observedAt": "2026-12-12T20:31:08Z",
+      "observedAt": "2026-12-12T20:46:20Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 expanded orientation search",
+      "observedAt": "2026-12-12T21:22:34Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 four-write exchange",
+      "observedAt": "2026-12-12T21:22:34Z",
       "status": "RUNNING",
       "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T03:33:07.663715+00:00",
-    "delta": -14,
-    "portfolio": 30143,
-    "priorPortfolio": 30157,
-    "standalone": 30143
+    "confirmedAt": "2026-12-12T21:13:10Z",
+    "delta": -2,
+    "portfolio": 30141,
+    "priorPortfolio": 30143,
+    "standalone": 30141
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T20:31:08Z",
+  "verifiedAt": "2026-12-12T21:24:08Z",
   "verifiedScore": 124795
 }
