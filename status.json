@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124801,
   "alerts": [
-    "Verified portfolio 124,798. Kaggle accepted 124,801.",
-    "917 cuts to checkpoint 123,881. Live leader 122,026; a strict lead needs 2,773 cuts.",
-    "Quotient rewrite held at 30,143 on practice. The normalized frontier is running on a physical Colab T4."
+    "Verified portfolio 124,797. Kaggle accepted 124,801.",
+    "916 cuts to checkpoint 123,881. Live leader 122,025; a strict lead needs 2,773 cuts.",
+    "The full quotient search completed both practice repeats at 30,143. Product reassociation is the next experiment."
   ],
-  "asOf": "2026-12-12T20:02:59Z",
+  "asOf": "2026-12-12T20:09:01Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 122026,
+  "leaderScore": 122025,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -66,8 +66,14 @@
     },
     {
       "label": "Colab T4 normalized frontier",
-      "observedAt": "2026-12-12T20:02:59Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T20:09:01Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 full quotient search",
+      "observedAt": "2026-12-12T20:09:01Z",
+      "status": "COMPLETE",
       "superseded": false
     }
   ],
@@ -80,6 +86,6 @@
     "standalone": 30143
   },
   "schema": 1,
-  "verifiedAt": "2026-12-12T19:39:13Z",
-  "verifiedScore": 124798
+  "verifiedAt": "2026-12-12T20:09:01Z",
+  "verifiedScore": 124797
 }
