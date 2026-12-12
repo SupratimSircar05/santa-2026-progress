@@ -1,17 +1,58 @@
 {
   "acceptedScore": 124795,
   "alerts": [
-    "Kaggle accepted 124,795. Both exact checkers replayed 1,000 puzzles with zero dead writes.",
-    "First place is 121,917. A strict lead needs 2,879 cuts. The next submission checkpoint is 914 cuts away.",
-    "The two-owner grid is still running at 163 and 164 of 200. At least seven provisional practice cuts passed exact replay.",
-    "Singleton priority saved 17 practice instructions in both repeats. Timeouts, overruns and different tapes held scored transfer.",
-    "The fixed-work Colab test also fell short of the practice gate. The new Kaggle register-width recovery batch reports running."
+    "Kaggle accepted 124,795. First place is 121,914. A strict lead needs 2,882 cuts.",
+    "Two-owner T4 benchmark reached 189 and 188 of 200 rows. Eleven provisional practice cuts passed both exact checkers.",
+    "Colab is testing overlapping target groups. Kaggle is running the bounded singleton test and accepted the persistent CUDA notebook.",
+    "Register-width recovery repeated 30,140 with no new cuts. The current practice store remains 30,140."
   ],
-  "asOf": "2026-12-12T22:58:43Z",
+  "asOf": "2026-12-12T23:12:17Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121917,
+  "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Kaggle T4 persistent CUDA worker",
+      "observedAt": "2026-12-12T23:12:17Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 overlapping target groups",
+      "observedAt": "2026-12-12T23:11:12Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 bounded singleton order",
+      "observedAt": "2026-12-12T23:12:17Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 two-owner rebuild grid",
+      "observedAt": "2026-12-12T23:08:21Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 register-width recovery",
+      "observedAt": "2026-12-12T23:03:45Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU two-write conditional donor practice",
+      "observedAt": "2026-12-12T23:04:30Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU diverse anchor-bank practice",
+      "observedAt": "2026-12-12T23:07:00Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
     {
       "label": "GPU shared stem with two long tails",
       "observedAt": "2026-12-12T18:20:11Z",
@@ -37,18 +78,6 @@
       "superseded": false
     },
     {
-      "label": "GPU two-write conditional donor practice",
-      "observedAt": "2026-12-12T18:20:11Z",
-      "status": "UNREPORTED",
-      "superseded": false
-    },
-    {
-      "label": "GPU diverse anchor-bank practice",
-      "observedAt": "2026-12-12T18:20:11Z",
-      "status": "UNREPORTED",
-      "superseded": false
-    },
-    {
       "label": "TPU uint32 recovery",
       "observedAt": "2026-12-12T18:20:11Z",
       "status": "UNREPORTED",
@@ -70,108 +99,6 @@
       "label": "Colab T4 normalized frontier",
       "observedAt": "2026-12-12T20:09:01Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 full quotient search",
-      "observedAt": "2026-12-12T20:09:01Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 product reassociation",
-      "observedAt": "2026-12-12T20:17:37Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 factored offset",
-      "observedAt": "2026-12-12T20:46:20Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 expanded orientation search",
-      "observedAt": "2026-12-12T21:22:34Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 four-write exchange",
-      "observedAt": "2026-12-12T21:30:38Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 shared numerator and divisor",
-      "observedAt": "2026-12-12T21:38:53Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle interactive T4 register rematerialization",
-      "observedAt": "2026-12-12T21:35:53Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 wider paired arithmetic search",
-      "observedAt": "2026-12-12T21:52:05Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 50-puzzle scored pilot",
-      "observedAt": "2026-12-12T21:47:24Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T22:58:05Z",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 shared-helper repeat",
-      "observedAt": "2026-12-12T22:22:41Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 literal register splice",
-      "observedAt": "2026-12-12T22:26:24Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 one-write splice",
-      "observedAt": "2026-12-12T22:29:43Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Colab T4 fixed-work rebuild",
-      "observedAt": "2026-12-12T22:56:26Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 offset-and-divisor batch",
-      "observedAt": "2026-12-12T22:42:10Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle dual-T4 singleton cone batch",
-      "observedAt": "2026-12-12T22:56:01Z",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 register-width recovery",
-      "observedAt": "2026-12-12T22:58:43Z",
-      "status": "RUNNING",
       "superseded": false
     }
   ],
