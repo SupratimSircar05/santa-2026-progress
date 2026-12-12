@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124795,
   "alerts": [
-    "Kaggle accepted 124,795. Exact Python and C++ checkers replayed all 1,000 puzzles with zero dead writes.",
-    "First place is 121,917. A strict lead needs 2,879 cuts. The next upload checkpoint is 914 cuts away.",
-    "The Kaggle rebuild lanes reached 108 and 109 of 200 practice puzzles. A verified interim backup preserves five provisional cuts across four puzzles.",
-    "The Colab fixed-work repeat reached 125 of 200 practice puzzles. Its scored pilot is conditional on both full repeats.",
-    "Kaggle admitted two separate private batches for offset-and-divisor and singleton cone search. Both report running. Full artifacts are pending."
+    "Kaggle accepted 124,795. Both exact checkers replayed 1,000 puzzles with zero dead writes.",
+    "First place is 121,917. A strict lead needs 2,879 cuts. The next submission checkpoint is 914 cuts away.",
+    "The two-owner grid has a verified provisional backup at 30,134, six below the practice portfolio. Full archive pending.",
+    "The Colab fixed-work run finished 175 of 200 puzzles in its first repeat. The Kaggle singleton cone batch reports running.",
+    "The offset-and-divisor batch completed both exact 200-puzzle repeats with zero timeouts and zero instruction savings."
   ],
-  "asOf": "2026-12-12T22:40:09Z",
+  "asOf": "2026-12-12T22:42:28Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121917,
   "nextCheckpoint": 123881,
@@ -128,7 +128,7 @@
     },
     {
       "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T22:38:23Z",
+      "observedAt": "2026-12-12T22:40:23Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -152,19 +152,19 @@
     },
     {
       "label": "Colab T4 fixed-work rebuild",
-      "observedAt": "2026-12-12T22:39:13Z",
+      "observedAt": "2026-12-12T22:42:10Z",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 offset-and-divisor batch",
-      "observedAt": "2026-12-12T22:39:13Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T22:42:10Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "Kaggle dual-T4 singleton cone batch",
-      "observedAt": "2026-12-12T22:40:09Z",
+      "observedAt": "2026-12-12T22:42:10Z",
       "status": "RUNNING",
       "superseded": false
     }
