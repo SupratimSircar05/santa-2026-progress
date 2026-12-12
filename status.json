@@ -3,11 +3,11 @@
   "alerts": [
     "Kaggle accepted 124,795. Both exact checkers replayed 1,000 puzzles with zero dead writes.",
     "First place is 121,917. A strict lead needs 2,879 cuts. The next submission checkpoint is 914 cuts away.",
-    "The two-owner grid has a verified provisional backup at 30,134, six below the practice portfolio. Full archive pending.",
-    "The Colab fixed-work run finished 175 of 200 puzzles in its first repeat. The Kaggle singleton cone batch reports running.",
-    "The offset-and-divisor batch completed both exact 200-puzzle repeats with zero timeouts and zero instruction savings."
+    "The two-owner grid is still running at 163 and 164 of 200. At least seven provisional practice cuts passed exact replay.",
+    "Singleton priority saved 17 practice instructions in both repeats. Timeouts, overruns and different tapes held scored transfer.",
+    "The fixed-work Colab test also fell short of the practice gate. The new Kaggle register-width recovery batch reports running."
   ],
-  "asOf": "2026-12-12T22:42:28Z",
+  "asOf": "2026-12-12T22:58:43Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121917,
   "nextCheckpoint": 123881,
@@ -128,7 +128,7 @@
     },
     {
       "label": "Kaggle dual-T4 deeper rebuilds",
-      "observedAt": "2026-12-12T22:40:23Z",
+      "observedAt": "2026-12-12T22:58:05Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -152,8 +152,8 @@
     },
     {
       "label": "Colab T4 fixed-work rebuild",
-      "observedAt": "2026-12-12T22:42:10Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-12T22:56:26Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -164,7 +164,13 @@
     },
     {
       "label": "Kaggle dual-T4 singleton cone batch",
-      "observedAt": "2026-12-12T22:42:10Z",
+      "observedAt": "2026-12-12T22:56:01Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 register-width recovery",
+      "observedAt": "2026-12-12T22:58:43Z",
       "status": "RUNNING",
       "superseded": false
     }
