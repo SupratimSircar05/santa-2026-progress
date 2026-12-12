@@ -1,42 +1,42 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Two verified practice cuts brought the practice portfolio to 30,161.",
-    "The stratified scored pilot saved zero instructions. A separate frozen Independent pilot is running.",
-    "The TPU notebook was saved and verified. Kaggle has yet to report execution."
+    "The verified practice portfolio is 30,161, with two new cuts backed up privately.",
+    "Both 50-puzzle scored pilots replayed exactly and saved zero instructions.",
+    "The TPU source is verified. Kaggle has yet to report execution."
   ],
-  "asOf": "2026-12-12T00:34:07.487735+00:00",
+  "asOf": "2026-12-12T00:41:00.128581+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU Independent scored pilot",
-      "observedAt": "2026-12-12T00:34:07.487735+00:00",
-      "status": "RUNNING",
+      "label": "GPU expanded anchor bank",
+      "observedAt": "2026-12-12T00:41:00.128581+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU combined interior continuation",
-      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "label": "GPU Independent scored pilot",
+      "observedAt": "2026-12-12T00:41:00.128581+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU stratified scored pilot",
-      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "observedAt": "2026-12-12T00:41:00.128581+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU shared intermediate endpoints",
-      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "label": "GPU combined interior continuation",
+      "observedAt": "2026-12-12T00:41:00.128581+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "TPU mixed-radix practice",
-      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "observedAt": "2026-12-12T00:41:00.128581+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
