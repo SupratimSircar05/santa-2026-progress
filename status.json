@@ -1,53 +1,53 @@
 {
   "acceptedScore": 124831,
   "alerts": [
-    "Two new T4 benchmarks are running on the locked 200-puzzle practice set.",
-    "The best verified portfolio is 124,828. Kaggle accepted 124,831.",
-    "Strict first place needs 2,747 more cuts. Next upload checkpoint is 123,881."
+    "Two verified practice cuts brought the practice portfolio to 30,161.",
+    "The stratified scored pilot saved zero instructions. A separate frozen Independent pilot is running.",
+    "The TPU notebook was saved and verified. Kaggle has yet to report execution."
   ],
-  "asOf": "2026-12-12T00:23:50.349729+00:00",
+  "asOf": "2026-12-12T00:34:07.487735+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 122082,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "GPU two-instruction continuations",
-      "observedAt": "2026-12-12T00:23:50.349729+00:00",
+      "label": "GPU Independent scored pilot",
+      "observedAt": "2026-12-12T00:34:07.487735+00:00",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "GPU combined interior continuation",
+      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "GPU stratified scored pilot",
+      "observedAt": "2026-12-12T00:34:07.487735+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "GPU shared intermediate endpoints",
-      "observedAt": "2026-12-12T00:23:50.349729+00:00",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "GPU connected repair beam",
-      "observedAt": "2026-12-12T00:17:41.417967+00:00",
+      "observedAt": "2026-12-12T00:34:07.487735+00:00",
       "status": "COMPLETE",
       "superseded": false
     },
     {
-      "label": "GPU schedule-first candidate selection",
-      "observedAt": "2026-12-12T00:17:41.417967+00:00",
-      "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "TPU search",
-      "observedAt": null,
+      "label": "TPU mixed-radix practice",
+      "observedAt": "2026-12-12T00:34:07.487735+00:00",
       "status": "UNREPORTED",
       "superseded": false
     }
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T00:17:41.417967+00:00",
-    "delta": 0,
-    "portfolio": 30163,
+    "confirmedAt": "2026-12-12T00:34:07.487735+00:00",
+    "delta": -2,
+    "portfolio": 30161,
     "priorPortfolio": 30163,
-    "standalone": 30163
+    "standalone": 30161
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T00:07:59.608907+00:00",
