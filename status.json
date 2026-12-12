@@ -1,11 +1,11 @@
 {
   "acceptedScore": 124801,
   "alerts": [
-    "Verified 124,798 after three licensed cuts. Kaggle accepted 124,801.",
+    "Kaggle accepted 124,801. The independently verified portfolio is 124,798.",
     "917 cuts to the next checkpoint and 2,761 cuts for a strict first-place lead.",
-    "A directed Steiner experiment is running on a physical Colab T4."
+    "Directed Steiner tied practice at 30,143. The quotient rewrite is running on a Colab T4."
   ],
-  "asOf": "2026-12-12T19:39:13Z",
+  "asOf": "2026-12-12T19:49:19Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 122038,
   "nextCheckpoint": 123881,
@@ -54,7 +54,13 @@
     },
     {
       "label": "Colab T4 directed Steiner",
-      "observedAt": "2026-12-12T19:39:13Z",
+      "observedAt": "2026-12-12T19:49:19Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Colab T4 quotient rewrite",
+      "observedAt": "2026-12-12T19:49:19Z",
       "status": "RUNNING",
       "superseded": false
     }
