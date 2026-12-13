@@ -5,15 +5,20 @@
     "Crossover replay saved 12 practice instructions. Two puzzles missed the required repeat coverage, so the verified portfolio is unchanged.",
     "The separate shared-quotient run completed with zero cuts. The alternate-route benchmark has two physical T4s. The confirmation stage was rate-limited."
   ],
-  "asOf": "2026-12-13T05:34:59.418331+00:00",
+  "asOf": "2026-12-13T06:03:27.941609+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121500,
+  "leaderScore": 121400,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Crossed support components practice",
+      "status": "COMPLETE",
+      "observedAt": "2026-12-13T06:03:27.941609+00:00"
+    },
+    {
       "label": "Projected grounding R2 practice",
-      "status": "RUNNING",
-      "observedAt": "2026-12-13T05:34:59.418331+00:00"
+      "status": "COMPLETE",
+      "observedAt": "2026-12-13T06:03:27.941609+00:00"
     },
     {
       "label": "Masked R1 scored pilot",
@@ -337,12 +342,12 @@
     }
   ],
   "practice": {
-    "priorPortfolio": 30075,
-    "portfolio": 30073,
-    "standalone": 30081,
+    "priorPortfolio": 30073,
+    "portfolio": 30071,
+    "standalone": 30079,
     "delta": -2,
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T05:20:20.077785+00:00"
+    "confirmedAt": "2026-12-13T06:02:49.686603+00:00"
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T05:26:05.249380+00:00",
