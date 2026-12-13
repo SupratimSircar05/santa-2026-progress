@@ -2,6 +2,9 @@
   "acceptedScore": 124786,
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "CAS crossover practice finished 1,600 of 1,600 attempts and cut 7 instructions, taking the verified practice score to 30,062.",
+    "Kaggle reports the 50-puzzle CAS scored pilot is running. Physical startup had no log at the last check.",
+    "Masked R1 scored pilot finished 400 of 400 attempts at 10,716 with zero cuts. Whole-target CRT finished 800 of 800 practice attempts at 30,069 with zero cuts.",
     "Split-paid quotient practice finished 800 of 800 attempts across 200 puzzles on two T4s and saved zero instructions. Practice remains 30,069.",
     "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
     "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
@@ -11,20 +14,45 @@
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T08:06:37.820744+00:00",
+  "asOf": "2026-12-13T08:34:05.876729+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Split-paid quotient practice",
-      "observedAt": "2026-12-13T08:04:14.746699+00:00",
+      "label": "CAS crossover scored pilot",
+      "observedAt": "2026-12-13T08:33:28Z",
+      "status": "RUNNING"
+    },
+    {
+      "label": "CAS crossover practice",
+      "observedAt": "2026-12-13T08:26:21.420073+00:00",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Whole-target CRT practice",
+      "observedAt": "2026-12-13T08:32:16.866851+00:00",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Masked R1 scored pilot",
+      "observedAt": "2026-12-13T08:20:35.613201+00:00",
       "status": "COMPLETE"
     },
     {
       "label": "Retirement-ranked cohort practice",
-      "observedAt": "2026-12-13T08:06:18Z",
+      "observedAt": "2026-12-13T08:32:41Z",
       "status": "QUEUED"
+    },
+    {
+      "label": "Typed TPU practice",
+      "observedAt": "2026-12-13T08:32:41Z",
+      "status": "QUEUED"
+    },
+    {
+      "label": "Split-paid quotient practice",
+      "observedAt": "2026-12-13T08:04:14.746699+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Joint exact-divisor routing practice",
@@ -40,11 +68,6 @@
       "label": "Focused Beam scored pilot",
       "observedAt": "2026-12-13T07:19:54Z",
       "status": "COMPLETE"
-    },
-    {
-      "label": "Typed TPU practice",
-      "observedAt": "2026-12-13T08:06:18Z",
-      "status": "QUEUED"
     },
     {
       "label": "Colab paid correction practice",
@@ -95,11 +118,6 @@
       "label": "Projected grounding R2 practice",
       "observedAt": "2026-12-13T06:03:27.941609+00:00",
       "status": "COMPLETE"
-    },
-    {
-      "label": "Masked R1 scored pilot",
-      "observedAt": "2026-12-13T05:26:05.249380+00:00",
-      "status": "RATE_LIMITED"
     },
     {
       "label": "Signed-neutral practice",
@@ -413,11 +431,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T07:04:40.002991+00:00",
-    "delta": -2,
-    "portfolio": 30069,
-    "priorPortfolio": 30071,
-    "standalone": 30076
+    "confirmedAt": "2026-12-13T08:30:39.855983+00:00",
+    "delta": -7,
+    "portfolio": 30062,
+    "priorPortfolio": 30069,
+    "standalone": 30062
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T07:15:16Z",
