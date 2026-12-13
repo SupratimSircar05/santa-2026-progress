@@ -2,15 +2,43 @@
   "acceptedScore": 124786,
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
+    "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
+    "Kaggle TPU is queued. Colab was last seen connecting at 07:24 UTC.",
     "Focused Beam and its matched control cut the combined practice score from 30,071 to 30,069.",
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T07:17:05.643814+00:00",
+  "asOf": "2026-12-13T07:38:26.489835+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Joint exact-divisor routing practice",
+      "observedAt": "2026-12-13T07:36:46+00:00",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Ordered cross-exit practice",
+      "observedAt": "2026-12-13T07:24:40.730156+00:00",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Focused Beam scored pilot",
+      "observedAt": "2026-12-13T07:19:54Z",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Typed TPU practice",
+      "observedAt": "2026-12-13T07:38:05Z",
+      "status": "QUEUED"
+    },
+    {
+      "label": "Colab paid correction practice",
+      "observedAt": "2026-12-13T07:24:57Z",
+      "status": "CONNECTING"
+    },
     {
       "label": "Quotient-window practice",
       "observedAt": "2026-12-13T07:05:42.126926+00:00",
@@ -27,11 +55,6 @@
       "status": "COMPLETE"
     },
     {
-      "label": "Colab paid correction practice",
-      "observedAt": "2026-12-13T06:47:58.654821+00:00",
-      "status": "CONNECTING"
-    },
-    {
       "label": "Shifted product practice",
       "observedAt": "2026-12-13T06:40:04.329406+00:00",
       "status": "COMPLETE"
@@ -45,11 +68,6 @@
       "label": "Crossed support components scored",
       "observedAt": "2026-12-13T06:18:46.375212+00:00",
       "status": "COMPLETE"
-    },
-    {
-      "label": "Typed TPU practice",
-      "observedAt": "2026-12-13T06:18:46.375212+00:00",
-      "status": "QUEUED"
     },
     {
       "label": "Kaggle TPU mixed-radix practice",
