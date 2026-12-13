@@ -1,31 +1,37 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "The 50-puzzle batched-tail scored run finished at 7,529. Both verifiers passed all 50 puzzles and found zero cuts.",
-    "Cached-midpoint and atomic-min practice benchmarks are running in Kaggle. A cloud collector will validate their outputs.",
-    "Kaggle accepted 124,790. A strict lead needs 2,893 additional cuts."
+    "Two-key junction and cached-midpoint practice runs are running in Kaggle with detached cloud collectors.",
+    "Atomic-min added zero cuts beyond the CAS control. The control showed twelve diagnostic practice cuts and the benchmark missed its timing gate. Verified practice stays at 30,105.",
+    "The batched-tail scored run verified 50/50 puzzles and found zero cuts. Kaggle accepted 124,790. A strict lead requires 2,893 cuts."
   ],
-  "asOf": "2026-12-13T02:37:20Z",
+  "asOf": "2026-12-13T02:46:06Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle T4 batched-tail scored transfer",
-      "observedAt": "2026-12-13T02:37:20Z",
-      "status": "COMPLETE",
+      "label": "Kaggle T4 two-key junction practice",
+      "observedAt": "2026-12-13T02:46:06Z",
+      "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 cached midpoint practice",
-      "observedAt": "2026-12-13T02:37:20Z",
+      "observedAt": "2026-12-13T02:46:06Z",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 atomic-min practice",
+      "observedAt": "2026-12-13T02:46:06Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 batched-tail scored transfer",
       "observedAt": "2026-12-13T02:37:20Z",
-      "status": "RUNNING",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
