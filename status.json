@@ -3,17 +3,17 @@
   "alerts": [
     "Kaggle accepted 124,794 instructions. Both exact validators passed all 1,000 puzzles.",
     "First place is 121,914. A strict lead needs 2,881 more cuts.",
-    "A new two-T4 benchmark is testing whether stable proof selection reduces run-to-run differences.",
+    "The two-T4 proof-selection benchmark restarted with a C++17-compatible comparator after a compiler error.",
     "The dependency-reversal benchmark is still running. Its partial practice replay saved three instructions."
   ],
-  "asOf": "2026-12-12T23:57:23Z",
+  "asOf": "2026-12-13T00:00:37Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121914,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 canonical proof selection",
-      "observedAt": "2026-12-12T23:57:23Z",
+      "observedAt": "2026-12-13T00:00:37Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -25,8 +25,8 @@
     },
     {
       "label": "Kaggle T4 stratified beam practice",
-      "observedAt": "2026-12-12T23:54:15Z",
-      "status": "UNREPORTED",
+      "observedAt": "2026-12-13T00:00:37Z",
+      "status": "RUNNING",
       "superseded": false
     },
     {
