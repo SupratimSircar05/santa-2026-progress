@@ -3,11 +3,11 @@
   "alerts": [
     "Exact masked recipe and shared quotient benchmarks passed offline checks and are staged.",
     "The focused beam and 12-versus-32 probe jobs are admitted. Kaggle has yet to report worker execution.",
-    "Kaggle accepted 124,790. A strict lead over 121,896 requires 2,895 cuts."
+    "Kaggle accepted 124,790. First place is now 121,776, so a strict lead requires 3,015 cuts."
   ],
-  "asOf": "2026-12-13T04:02:13Z",
+  "asOf": "2026-12-13T04:03:25Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121896,
+  "leaderScore": 121776,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
