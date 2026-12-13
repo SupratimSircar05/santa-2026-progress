@@ -1,25 +1,49 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "The batched-tail test saved five more instructions on practice. Both referees validated all 200 puzzles at 30,105.",
-    "The 50-puzzle paired-bridge scored run finished at 10,352 with zero improvements. A batched-tail scored test is in preparation.",
-    "Kaggle accepted 124,790. The next checkpoint is 123,881."
+    "Batched-tail scored transfer verified both physical T4s and logged 25/50 rows. The scored result is pending.",
+    "Both practice verifiers confirmed 30,105. The retained-correction, two-helper and matched-restart runs supplied zero additional cuts.",
+    "Kaggle accepted 124,790. A strict lead needs 2,893 additional cuts."
   ],
-  "asOf": "2026-12-13T02:18:31Z",
+  "asOf": "2026-12-13T02:29:22Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle paired-bridge scored transfer",
-      "observedAt": "2026-12-13T02:18:31Z",
-      "status": "COMPLETE",
+      "label": "Kaggle T4 batched-tail scored transfer",
+      "observedAt": "2026-12-13T02:29:22Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 cached midpoint practice",
+      "observedAt": "2026-12-13T02:29:22Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 atomic-min practice",
+      "observedAt": "2026-12-13T02:29:22Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "Kaggle T4 two-helper practice",
+      "observedAt": "2026-12-13T02:29:22Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 retained shared correction",
+      "observedAt": "2026-12-13T02:29:22Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle paired-bridge scored transfer",
       "observedAt": "2026-12-13T02:18:31Z",
-      "status": "UNREPORTED",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -32,12 +56,6 @@
       "label": "Kaggle T4 batched repair tails",
       "observedAt": "2026-12-13T02:18:31Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 retained shared correction",
-      "observedAt": "2026-12-13T02:18:31Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
