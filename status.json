@@ -2,11 +2,12 @@
   "acceptedScore": 124794,
   "alerts": [
     "Kaggle accepted 124,794. First place is 121,911. A strict lead needs 2,884 more cuts.",
+    "Dependency reversal improved practice from 30,128 to 30,114. All 800 attempts finished within budget.",
     "The completed dual-T4 proof-selection test saved 24 and 27 practice instructions. Timing and repeat checks blocked promotion.",
     "A new 50-puzzle scored pilot was admitted. Its selection used published instruction counts only.",
     "The aggregate scored ledger still has 1,000 of 1,000 rows passing both independent replays."
   ],
-  "asOf": "2026-12-13T00:11:56Z",
+  "asOf": "2026-12-13T00:13:57Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121911,
   "nextCheckpoint": 123881,
@@ -31,8 +32,8 @@
     },
     {
       "label": "Kaggle T4 dependency reversal benchmark",
-      "observedAt": "2026-12-12T23:54:15Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T00:13:57Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -140,11 +141,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-12T23:15:36Z",
-    "delta": -12,
-    "portfolio": 30128,
-    "priorPortfolio": 30140,
-    "standalone": 30130
+    "confirmedAt": "2026-12-13T00:13:57Z",
+    "delta": -14,
+    "portfolio": 30114,
+    "priorPortfolio": 30128,
+    "standalone": 30114
   },
   "schema": 1,
   "verifiedAt": "2026-12-12T23:50:51Z",
