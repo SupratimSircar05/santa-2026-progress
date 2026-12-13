@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle accepted 124,790. First place is 121,688. A strict lead requires 3,103 cuts.",
-    "Kaggle reports crossover, signed-neutral and mixed-radix as queued. None has worker output yet.",
-    "The focused beam repair is staged and awaits a freed T4 slot. Follow-up admission still uses the laptop watcher."
+    "Kaggle accepted 124,790. First place is 121,652. A strict lead requires 3,139 cuts.",
+    "The crossover batch and the separate shared-quotient editor are running. Neither has a verified benchmark result yet.",
+    "Kaggle queued signed-neutral and mixed-radix. The focused beam retry still needs a freed slot and the laptop watcher."
   ],
-  "asOf": "2026-12-13T04:23:31Z",
+  "asOf": "2026-12-13T04:32:23+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121688,
+  "leaderScore": 121652,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -36,14 +36,14 @@
     },
     {
       "label": "Kaggle T4 shared quotient roots",
-      "observedAt": "2026-12-13T04:02:13Z",
-      "status": "STAGED",
+      "observedAt": "2026-12-13T04:31:47+00:00",
+      "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T04:21:55.293449+00:00",
-      "status": "QUEUED",
+      "observedAt": "2026-12-13T04:31:59+00:00",
+      "status": "RUNNING",
       "superseded": false
     },
     {
