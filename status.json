@@ -1,30 +1,30 @@
 {
   "acceptedScore": 124787,
   "alerts": [
-    "Verified portfolio reached 124,786. Kaggle accepted 124,787. First place is 121,300, so the verified portfolio needs 3,487 cuts for a strict lead.",
-    "Shifted-product practice finished on two T4s. All 200 puzzles replayed. Score 30,071 with zero cuts.",
-    "Quotient-window and Focused Beam each reported two physical T4s. Both practice runs are in progress.",
+    "Verified portfolio 124,786. Kaggle accepted 124,787. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "Focused Beam and its matched control cut the combined practice score from 30,071 to 30,069.",
+    "Quotient-window practice finished with zero cuts. The paid-correction test is starting on Kaggle.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T07:00:44.440408+00:00",
+  "asOf": "2026-12-13T07:05:42.126926+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121300,
+  "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Quotient-window practice",
-      "observedAt": "2026-12-13T07:00:44.440408+00:00",
-      "status": "RUNNING"
+      "observedAt": "2026-12-13T07:05:42.126926+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Focused Beam R2 practice",
-      "observedAt": "2026-12-13T07:00:44.440408+00:00",
-      "status": "RUNNING"
+      "observedAt": "2026-12-13T07:05:42.126926+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Paid correction practice",
-      "observedAt": "2026-12-13T06:47:58.654821+00:00",
-      "status": "RATE_LIMITED"
+      "observedAt": "2026-12-13T07:05:42.126926+00:00",
+      "status": "STARTUP_PENDING"
     },
     {
       "label": "Colab paid correction practice",
