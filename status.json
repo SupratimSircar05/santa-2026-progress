@@ -1,13 +1,13 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle accepted 124,790. First place is 121,715. A strict lead requires 3,076 cuts.",
-    "Crossover, signed-neutral and TPU mixed-radix have no reported worker output. The focused beam repair is staged and awaits a freed T4 slot.",
-    "Colab is still connecting. The current follow-up watcher needs the laptop awake."
+    "Kaggle accepted 124,790. First place is 121,688. A strict lead requires 3,103 cuts.",
+    "Kaggle reports crossover, signed-neutral and mixed-radix as queued. None has worker output yet.",
+    "The focused beam repair is staged and awaits a freed T4 slot. Follow-up admission still uses the laptop watcher."
   ],
-  "asOf": "2026-12-13T04:15:41Z",
+  "asOf": "2026-12-13T04:23:31Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121715,
+  "leaderScore": 121688,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "label": "Kaggle TPU mixed-radix practice",
-      "observedAt": null,
-      "status": "STARTUP_PENDING",
+      "observedAt": "2026-12-13T04:21:55.781044+00:00",
+      "status": "QUEUED",
       "superseded": false
     },
     {
@@ -42,14 +42,14 @@
     },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T04:07:58Z",
-      "status": "STARTUP_PENDING",
+      "observedAt": "2026-12-13T04:21:55.293449+00:00",
+      "status": "QUEUED",
       "superseded": false
     },
     {
       "label": "Kaggle T4 signed neutral comparison",
-      "observedAt": "2026-12-13T04:07:58Z",
-      "status": "STARTUP_PENDING",
+      "observedAt": "2026-12-13T04:21:55.260111+00:00",
+      "status": "QUEUED",
       "superseded": false
     },
     {
