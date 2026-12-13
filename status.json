@@ -12,19 +12,19 @@
   "notebooks": [
     {
       "label": "Kaggle T4 repaired focused CAS beam",
-      "observedAt": "2026-12-13T04:14:58Z",
+      "observedAt": null,
       "status": "WAITING_FOR_GPU_SLOT",
       "superseded": false
     },
     {
       "label": "Kaggle T4 latent quotient root tiers",
-      "observedAt": "2026-12-13T04:14:30Z",
+      "observedAt": "2026-12-13T04:15:27Z",
       "status": "OFFLINE_VALIDATED",
       "superseded": false
     },
     {
       "label": "Kaggle TPU mixed-radix practice",
-      "observedAt": "2026-12-13T04:13:40Z",
+      "observedAt": null,
       "status": "STARTUP_PENDING",
       "superseded": false
     },
@@ -42,19 +42,19 @@
     },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T04:13:40Z",
+      "observedAt": "2026-12-13T04:07:58Z",
       "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 signed neutral comparison",
-      "observedAt": "2026-12-13T04:13:40Z",
+      "observedAt": "2026-12-13T04:07:58Z",
       "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 focused CAS beam practice",
-      "observedAt": "2026-12-13T04:07:56Z",
+      "observedAt": null,
       "status": "ERROR",
       "superseded": false
     },
@@ -198,7 +198,7 @@
     },
     {
       "label": "Colab T4 stratified beam practice",
-      "observedAt": "2026-12-13T04:11:35Z",
+      "observedAt": null,
       "status": "CONNECTION_UNAVAILABLE",
       "superseded": false
     },
