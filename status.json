@@ -1,13 +1,13 @@
 {
-  "acceptedScore": 124790,
+  "acceptedScore": 124789,
   "alerts": [
     "Kaggle accepted 124,790. First place is 121,600. A strict lead requires 3,191 cuts.",
     "Crossover replay saved 12 practice instructions. Two puzzles missed the required repeat coverage, so the verified portfolio is unchanged.",
     "The separate shared-quotient run completed with zero cuts. The alternate-route benchmark has two physical T4s. The confirmation stage was rate-limited."
   ],
-  "asOf": "2026-12-13T04:46:47+00:00",
+  "asOf": "2026-12-13T05:04:03.975240+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121600,
+  "leaderScore": 121500,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
@@ -320,6 +320,6 @@
     "standalone": 30083
   },
   "schema": 1,
-  "verifiedAt": "2026-12-13T04:08:09Z",
-  "verifiedScore": 124790
+  "verifiedAt": "2026-12-13T05:04:03.975240+00:00",
+  "verifiedScore": 124789
 }
