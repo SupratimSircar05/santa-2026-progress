@@ -3,7 +3,7 @@
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
     "CAS crossover practice finished 1,600 of 1,600 attempts and cut 7 instructions, taking the verified practice score to 30,062.",
-    "Kaggle reports the 50-puzzle CAS scored pilot is running. Physical startup had no log at the last check.",
+    "The 50-puzzle CAS scored pilot finished all 400 attempts on two T4 GPUs. Both validators scored it at 10,716 with zero instruction savings.",
     "Masked R1 scored pilot finished 400 of 400 attempts at 10,716 with zero cuts. Whole-target CRT finished 800 of 800 practice attempts at 30,069 with zero cuts.",
     "Split-paid quotient practice finished 800 of 800 attempts across 200 puzzles on two T4s and saved zero instructions. Practice remains 30,069.",
     "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
@@ -14,15 +14,15 @@
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T08:34:05.876729+00:00",
+  "asOf": "2026-12-13T08:41:37+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "CAS crossover scored pilot",
-      "observedAt": "2026-12-13T08:33:28Z",
-      "status": "RUNNING"
+      "observedAt": "2026-12-13T08:41:37+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "CAS crossover practice",
