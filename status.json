@@ -1,31 +1,37 @@
 {
   "acceptedScore": 124794,
   "alerts": [
-    "Verified local score 124,793. Kaggle accepted 124,794. First place is 121,911.",
-    "The qualified reroot solver started a scored pilot on two Tesla T4s. Its 50 rows use a frozen incumbent.",
-    "Rerooting improved the practice portfolio from 30,128 to 30,114. All 800 attempts finished within budget."
+    "The current practice portfolio is 30,112 after two additional exact stratified-beam cuts.",
+    "The scoped scored reroot test finished 50/50 with all 200 attempts and found no strict savings.",
+    "Boxes detected the released batch slot and authenticated one launch of the ranked R2 GPU test."
   ],
-  "asOf": "2026-12-13T00:23:44Z",
+  "asOf": "2026-12-13T00:38:20Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121911,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 qualified reroot scored pilot",
-      "observedAt": "2026-12-13T00:22:27.547054+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T00:38:20Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 stratified beam practice",
+      "observedAt": "2026-12-13T00:38:20Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 ranked R2 practice",
+      "observedAt": "2026-12-13T00:38:20Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "Kaggle T4 canonical proof selection",
       "observedAt": "2026-12-13T00:11:56Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 stratified beam practice",
-      "observedAt": "2026-12-13T00:11:56Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
@@ -145,11 +151,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T00:13:57Z",
-    "delta": -14,
-    "portfolio": 30114,
-    "priorPortfolio": 30128,
-    "standalone": 30114
+    "confirmedAt": "2026-12-13T00:37:16Z",
+    "delta": -2,
+    "portfolio": 30112,
+    "priorPortfolio": 30114,
+    "standalone": 30124
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T00:23:44Z",
