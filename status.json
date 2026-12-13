@@ -1,12 +1,12 @@
 {
-  "acceptedScore": 124787,
+  "acceptedScore": 124786,
   "alerts": [
-    "Verified portfolio 124,786. Kaggle accepted 124,787. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
     "Focused Beam and its matched control cut the combined practice score from 30,071 to 30,069.",
-    "Quotient-window practice finished with zero cuts. The paid-correction test is starting on Kaggle.",
+    "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T07:05:42.126926+00:00",
+  "asOf": "2026-12-13T07:17:05.643814+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
@@ -23,8 +23,8 @@
     },
     {
       "label": "Paid correction practice",
-      "observedAt": "2026-12-13T07:05:42.126926+00:00",
-      "status": "STARTUP_PENDING"
+      "observedAt": "2026-12-13T07:15:43Z",
+      "status": "COMPLETE"
     },
     {
       "label": "Colab paid correction practice",
@@ -383,13 +383,13 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T06:02:49.686603+00:00",
+    "confirmedAt": "2026-12-13T07:04:40.002991+00:00",
     "delta": -2,
-    "portfolio": 30071,
-    "priorPortfolio": 30073,
-    "standalone": 30079
+    "portfolio": 30069,
+    "priorPortfolio": 30071,
+    "standalone": 30076
   },
   "schema": 1,
-  "verifiedAt": "2026-12-13T05:26:05.249380+00:00",
+  "verifiedAt": "2026-12-13T07:15:16Z",
   "verifiedScore": 124786
 }
