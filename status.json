@@ -1,19 +1,25 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle acknowledged the 50-puzzle scored CAS run and projected grounding practice run. Worker execution is unreported.",
-    "Cached midpoint ran 800 attempts on two T4s. It was 1.169\u00d7 faster across matched cases and found one provisional practice cut. Verified practice remains 30,083.",
+    "The scored CAS pilot completed all 200 attempts on two T4s. Both referees verified all 50 puzzles. The pilot found zero cuts.",
+    "Kaggle acknowledged the focused-beam follow-up. Its worker startup and the projected-grounding practice startup are pending.",
     "Kaggle accepted 124,790 and lists first at 121,896. A strict lead requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:22:33Z",
+  "asOf": "2026-12-13T03:35:16Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle T4 fixed CAS scored pilot",
-      "observedAt": "2026-12-13T03:22:33Z",
+      "label": "Kaggle T4 focused CAS beam practice",
+      "observedAt": "2026-12-13T03:31:58Z",
       "status": "STARTUP_PENDING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 fixed CAS scored pilot",
+      "observedAt": "2026-12-13T03:31:53Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
