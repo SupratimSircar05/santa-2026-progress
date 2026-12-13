@@ -3,13 +3,26 @@
   "alerts": [
     "The scored CAS pilot completed all 200 attempts on two T4s. Both referees verified all 50 puzzles. The pilot found zero cuts.",
     "Kaggle acknowledged the focused-beam follow-up. Its worker startup and the projected-grounding practice startup are pending.",
+    "Two matched CUDA comparisons passed offline verification and are staged for available GPU capacity.",
     "Kaggle accepted 124,790 and lists first at 121,896. A strict lead requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:35:16Z",
+  "asOf": "2026-12-13T03:39:33Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Kaggle T4 CAS probe-budget comparison",
+      "observedAt": "2026-12-13T03:39:33Z",
+      "status": "STAGED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 signed neutral comparison",
+      "observedAt": "2026-12-13T03:39:33Z",
+      "status": "STAGED",
+      "superseded": false
+    },
     {
       "label": "Kaggle T4 focused CAS beam practice",
       "observedAt": "2026-12-13T03:31:58Z",
