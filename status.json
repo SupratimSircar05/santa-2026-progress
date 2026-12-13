@@ -2,6 +2,7 @@
   "acceptedScore": 124786,
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
     "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
     "Kaggle TPU is queued. Colab was last seen connecting at 07:24 UTC.",
@@ -9,11 +10,16 @@
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T07:38:26.489835+00:00",
+  "asOf": "2026-12-13T07:43:07.445285+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Retirement-ranked cohort practice",
+      "observedAt": "2026-12-13T07:42:53Z",
+      "status": "QUEUED"
+    },
     {
       "label": "Joint exact-divisor routing practice",
       "observedAt": "2026-12-13T07:36:46+00:00",
