@@ -2,6 +2,7 @@
   "acceptedScore": 124786,
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,200, requiring 3,587 cuts for a strict lead.",
+    "Split-paid quotient practice finished 800 of 800 attempts across 200 puzzles on two T4s and saved zero instructions. Practice remains 30,069.",
     "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
     "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
@@ -10,14 +11,19 @@
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T07:43:07.445285+00:00",
+  "asOf": "2026-12-13T08:06:37.820744+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Split-paid quotient practice",
+      "observedAt": "2026-12-13T08:04:14.746699+00:00",
+      "status": "COMPLETE"
+    },
+    {
       "label": "Retirement-ranked cohort practice",
-      "observedAt": "2026-12-13T07:42:53Z",
+      "observedAt": "2026-12-13T08:06:18Z",
       "status": "QUEUED"
     },
     {
@@ -37,7 +43,7 @@
     },
     {
       "label": "Typed TPU practice",
-      "observedAt": "2026-12-13T07:38:05Z",
+      "observedAt": "2026-12-13T08:06:18Z",
       "status": "QUEUED"
     },
     {
