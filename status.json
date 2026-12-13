@@ -2,15 +2,20 @@
   "acceptedScore": 124787,
   "alerts": [
     "Verified portfolio reached 124,786. Kaggle accepted 124,787. First place is 121,300, so the verified portfolio needs 3,487 cuts for a strict lead.",
-    "Crossed-support scored pilot completed on two T4s. All 50 puzzles replayed and no instructions were saved.",
+    "Shifted-product practice finished on two T4s. All 200 puzzles replayed. Score 30,071 with zero cuts.",
     "Focused Beam R2 and Typed TPU are queued. The mixed-radix reconcile notebook failed its startup dtype check.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T06:23:37.647904+00:00",
+  "asOf": "2026-12-13T06:40:04.329406+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121300,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Shifted product practice",
+      "observedAt": "2026-12-13T06:40:04.329406+00:00",
+      "status": "COMPLETE"
+    },
     {
       "label": "Target-only reach practice",
       "observedAt": "2026-12-13T06:23:37.647904+00:00",
