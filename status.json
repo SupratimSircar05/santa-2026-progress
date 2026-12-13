@@ -1,44 +1,65 @@
 {
-  "acceptedScore": 124789,
+  "acceptedScore": 124787,
   "alerts": [
-    "Kaggle accepted 124,790. First place is 121,600. A strict lead requires 3,191 cuts.",
-    "Crossover replay saved 12 practice instructions. Two puzzles missed the required repeat coverage, so the verified portfolio is unchanged.",
-    "The separate shared-quotient run completed with zero cuts. The alternate-route benchmark has two physical T4s. The confirmation stage was rate-limited."
+    "Kaggle accepted 124,787. First place is 121,300. A strict lead requires 3,488 cuts.",
+    "Crossed-support scored pilot completed on two T4s. All 50 puzzles replayed and no instructions were saved.",
+    "Focused Beam R2 and Typed TPU are queued. The mixed-radix reconcile notebook failed its startup dtype check.",
+    "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T06:03:27.941609+00:00",
+  "asOf": "2026-12-13T06:18:46.375212+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121400,
+  "leaderScore": 121300,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Crossed support components scored",
+      "observedAt": "2026-12-13T06:18:46.375212+00:00",
+      "status": "COMPLETE"
+    },
+    {
+      "label": "Focused Beam R2 practice",
+      "observedAt": "2026-12-13T06:18:46.375212+00:00",
+      "status": "QUEUED"
+    },
+    {
+      "label": "Typed TPU practice",
+      "observedAt": "2026-12-13T06:18:46.375212+00:00",
+      "status": "QUEUED"
+    },
+    {
+      "label": "Kaggle TPU mixed-radix practice",
+      "observedAt": "2026-12-13T06:18:46.375212+00:00",
+      "status": "ERROR"
+    },
+    {
       "label": "Crossed support components practice",
-      "status": "COMPLETE",
-      "observedAt": "2026-12-13T06:03:27.941609+00:00"
+      "observedAt": "2026-12-13T06:03:27.941609+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Projected grounding R2 practice",
-      "status": "COMPLETE",
-      "observedAt": "2026-12-13T06:03:27.941609+00:00"
+      "observedAt": "2026-12-13T06:03:27.941609+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Masked R1 scored pilot",
-      "status": "RATE_LIMITED",
-      "observedAt": "2026-12-13T05:26:05.249380+00:00"
+      "observedAt": "2026-12-13T05:26:05.249380+00:00",
+      "status": "RATE_LIMITED"
     },
     {
       "label": "Signed-neutral practice",
-      "status": "COMPLETE",
-      "observedAt": "2026-12-13T05:21:33.555709+00:00"
+      "observedAt": "2026-12-13T05:21:33.555709+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Crossed-support practice",
-      "status": "COMPLETE",
-      "observedAt": "2026-12-13T05:16:16.580067+00:00"
+      "observedAt": "2026-12-13T05:16:16.580067+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Masked R1 practice",
-      "status": "COMPLETE",
-      "observedAt": "2026-12-13T05:11:01.131606+00:00"
+      "observedAt": "2026-12-13T05:11:01.131606+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Kaggle T4 alternate quotient routes",
@@ -68,12 +89,6 @@
       "label": "Kaggle T4 latent quotient root tiers",
       "observedAt": "2026-12-13T04:15:27Z",
       "status": "OFFLINE_VALIDATED",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle TPU mixed-radix practice",
-      "observedAt": "2026-12-13T04:21:55.781044+00:00",
-      "status": "QUEUED",
       "superseded": false
     },
     {
@@ -342,12 +357,12 @@
     }
   ],
   "practice": {
-    "priorPortfolio": 30073,
-    "portfolio": 30071,
-    "standalone": 30079,
-    "delta": -2,
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T06:02:49.686603+00:00"
+    "confirmedAt": "2026-12-13T06:02:49.686603+00:00",
+    "delta": -2,
+    "portfolio": 30071,
+    "priorPortfolio": 30073,
+    "standalone": 30079
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T05:26:05.249380+00:00",
