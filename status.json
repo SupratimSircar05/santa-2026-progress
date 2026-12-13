@@ -1,19 +1,19 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "The scored CAS pilot completed 200 attempts and found zero cuts. Both referees verified all 50 puzzles.",
-    "Projected grounding reached two T4s. NVCC stopped at an ambiguous fixture call before search. The next queue is checking the freed slot.",
+    "The scored CAS pilot completed 200 attempts with zero cuts. Both referees verified all 50 puzzles.",
+    "Kaggle accepted the probe-budget comparison for execution. The projected-grounding compile fix passed offline replay. Signed neutral is staged.",
     "Kaggle accepted 124,790. A strict lead over 121,896 requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:43:42Z",
+  "asOf": "2026-12-13T03:45:21Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T03:39:33Z",
-      "status": "STAGED",
+      "observedAt": "2026-12-13T03:45:21Z",
+      "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
