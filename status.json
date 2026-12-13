@@ -1,19 +1,37 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle accepted 124,790. First place is 121,652. A strict lead requires 3,139 cuts.",
-    "The crossover batch and the separate shared-quotient editor are running. Neither has a verified benchmark result yet.",
-    "Kaggle queued signed-neutral and mixed-radix. The focused beam retry still needs a freed slot and the laptop watcher."
+    "Kaggle accepted 124,790. First place is 121,600. A strict lead requires 3,191 cuts.",
+    "Crossover replay saved 12 practice instructions. Two puzzles missed the required repeat coverage, so the verified portfolio is unchanged.",
+    "The separate shared-quotient run completed with zero cuts. The alternate-route benchmark has two physical T4s. The confirmation stage was rate-limited."
   ],
-  "asOf": "2026-12-13T04:32:23+00:00",
+  "asOf": "2026-12-13T04:46:47+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121652,
+  "leaderScore": 121600,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 alternate quotient routes",
+      "observedAt": "2026-12-13T04:45:59.184277+00:00",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 crossover confirmation",
+      "observedAt": "2026-12-13T04:46:18.529690+00:00",
+      "status": "STAGING_UNCONFIRMED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 paid radix comparison",
+      "observedAt": null,
+      "status": "OFFLINE_VALIDATED",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 repaired focused CAS beam",
       "observedAt": null,
-      "status": "WAITING_FOR_GPU_SLOT",
+      "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
@@ -36,14 +54,14 @@
     },
     {
       "label": "Kaggle T4 shared quotient roots",
-      "observedAt": "2026-12-13T04:31:47+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T04:36:25.400298+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T04:31:59+00:00",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T04:41:51.675387+00:00",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
