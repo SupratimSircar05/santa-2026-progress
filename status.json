@@ -11,12 +11,12 @@
     "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
     "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
-    "Kaggle TPU is queued. Colab was last seen connecting at 07:24 UTC.",
+    "Kaggle TPU is queued. Colab reports that the current account has reached its GPU usage limit.",
     "Focused Beam and its matched control cut the combined practice score from 30,071 to 30,069.",
     "Quotient-window and paid-correction practice each finished with zero cuts.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T08:53:20.432623+00:00",
+  "asOf": "2026-12-13T09:01:41+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121200,
   "nextCheckpoint": 123881,
@@ -82,9 +82,9 @@
       "status": "COMPLETE"
     },
     {
-      "label": "Colab paid correction practice",
-      "observedAt": "2026-12-13T07:24:57Z",
-      "status": "CONNECTING"
+      "label": "Colab GPU runtime",
+      "observedAt": "2026-12-13T09:01:41+00:00",
+      "status": "CONNECTION_UNAVAILABLE"
     },
     {
       "label": "Quotient-window practice",
