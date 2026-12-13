@@ -1,25 +1,25 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle accepted the corrected 50-puzzle CAS scored notebook for execution. Its worker startup is pending.",
-    "Two-star finished with zero cuts. Projected grounding is staged against the verified 30,083 practice bank.",
-    "The accepted scored portfolio is 124,790. First place is 121,896, so a strict lead requires 2,895 cuts."
+    "Kaggle acknowledged the 50-puzzle scored CAS run and projected grounding practice run. Worker execution is unreported.",
+    "Cached midpoint ran 800 attempts on two T4s. It was 1.169\u00d7 faster across matched cases and found one provisional practice cut. Verified practice remains 30,083.",
+    "Kaggle accepted 124,790 and lists first at 121,896. A strict lead requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:10:46Z",
+  "asOf": "2026-12-13T03:22:33Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 fixed CAS scored pilot",
-      "observedAt": "2026-12-13T03:10:46Z",
+      "observedAt": "2026-12-13T03:22:33Z",
       "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 projected grounding practice",
-      "observedAt": "2026-12-13T03:10:46Z",
-      "status": "STAGED",
+      "observedAt": "2026-12-13T03:22:33Z",
+      "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
@@ -30,8 +30,8 @@
     },
     {
       "label": "Kaggle T4 cached midpoint practice",
-      "observedAt": "2026-12-13T03:10:46Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T03:22:33Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
