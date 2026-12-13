@@ -1,15 +1,21 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "The paired bridge saved two instructions on practice. Both referees validated all 200 puzzles at 30,110.",
-    "The two-helper benchmark is staged. Its cloud watcher will start it when a GPU batch slot opens.",
-    "Kaggle accepted 124,790 instructions. The next checkpoint is 123,881."
+    "Practice is 30,110 instructions. Both exact referees validated all 200 puzzles.",
+    "The qualified paired bridge started its 50-puzzle scored test. Physical fixture results are pending.",
+    "Kaggle accepted 124,790. The next automatic checkpoint is 123,881."
   ],
-  "asOf": "2026-12-13T01:51:02Z",
+  "asOf": "2026-12-13T02:01:31Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Kaggle paired-bridge scored transfer",
+      "observedAt": "2026-12-13T02:01:31Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
     {
       "label": "Kaggle T4 paired-bridge practice",
       "observedAt": "2026-12-13T01:51:02Z",
