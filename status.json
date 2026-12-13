@@ -1,31 +1,37 @@
 {
   "acceptedScore": 124794,
   "alerts": [
-    "Kaggle accepted 124,794 instructions. Both exact validators passed all 1,000 puzzles.",
-    "First place is 121,914. A strict lead needs 2,881 more cuts.",
-    "The two-T4 proof-selection benchmark restarted with a C++17-compatible comparator after a compiler error.",
-    "The dependency-reversal benchmark is still running. Its partial practice replay saved three instructions."
+    "Kaggle accepted 124,794. First place is 121,911. A strict lead needs 2,884 more cuts.",
+    "The completed dual-T4 proof-selection test saved 24 and 27 practice instructions. Timing and repeat checks blocked promotion.",
+    "A new 50-puzzle scored pilot was admitted. Its selection used published instruction counts only.",
+    "The aggregate scored ledger still has 1,000 of 1,000 rows passing both independent replays."
   ],
-  "asOf": "2026-12-13T00:00:37Z",
+  "asOf": "2026-12-13T00:11:56Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121914,
+  "leaderScore": 121911,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 canonical proof selection",
-      "observedAt": "2026-12-13T00:00:37Z",
+      "observedAt": "2026-12-13T00:11:56Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 stratified beam practice",
+      "observedAt": "2026-12-13T00:11:56Z",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 high-headroom scored pilot",
+      "observedAt": "2026-12-13T00:11:56Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "Kaggle T4 dependency reversal benchmark",
       "observedAt": "2026-12-12T23:54:15Z",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 stratified beam practice",
-      "observedAt": "2026-12-13T00:00:37Z",
       "status": "RUNNING",
       "superseded": false
     },
