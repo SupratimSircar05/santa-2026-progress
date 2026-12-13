@@ -1,24 +1,36 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Fixed CAS verified 22 repeat-stable practice cuts across 14 puzzles. Both exact validators confirmed 30,083.",
-    "The scored CAS pilot is in preparation. The two-star and cached-midpoint benchmarks are running in Kaggle.",
-    "Kaggle accepted 124,790. A strict first-place lead requires 2,893 scored cuts."
+    "Kaggle accepted the corrected 50-puzzle CAS scored notebook for execution. Its worker startup is pending.",
+    "Two-star finished with zero cuts. Projected grounding is staged against the verified 30,083 practice bank.",
+    "The accepted scored portfolio is 124,790. First place is 121,896, so a strict lead requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:02:17Z",
+  "asOf": "2026-12-13T03:10:46Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121898,
+  "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 fixed CAS scored pilot",
+      "observedAt": "2026-12-13T03:10:46Z",
+      "status": "STARTUP_PENDING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 projected grounding practice",
+      "observedAt": "2026-12-13T03:10:46Z",
+      "status": "STAGED",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 two-star practice",
-      "observedAt": "2026-12-13T03:02:17Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T03:10:46Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
       "label": "Kaggle T4 cached midpoint practice",
-      "observedAt": "2026-12-13T03:02:17Z",
+      "observedAt": "2026-12-13T03:10:46Z",
       "status": "RUNNING",
       "superseded": false
     },
