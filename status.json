@@ -1,15 +1,33 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Exact masked recipe and shared quotient benchmarks passed offline checks and are staged.",
-    "The focused beam and 12-versus-32 probe jobs are admitted. Kaggle has yet to report worker execution.",
-    "Kaggle accepted 124,790. First place is now 121,776, so a strict lead requires 3,015 cuts."
+    "Kaggle accepted 124,790. First place is 121,715. A strict lead requires 3,076 cuts.",
+    "Crossover, signed-neutral and TPU mixed-radix have no reported worker output. The focused beam repair is staged and awaits a freed T4 slot.",
+    "Colab is still connecting. The current follow-up watcher needs the laptop awake."
   ],
-  "asOf": "2026-12-13T04:03:25Z",
+  "asOf": "2026-12-13T04:15:41Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121776,
+  "leaderScore": 121715,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Kaggle T4 repaired focused CAS beam",
+      "observedAt": "2026-12-13T04:14:58Z",
+      "status": "WAITING_FOR_GPU_SLOT",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 latent quotient root tiers",
+      "observedAt": "2026-12-13T04:14:30Z",
+      "status": "OFFLINE_VALIDATED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle TPU mixed-radix practice",
+      "observedAt": "2026-12-13T04:13:40Z",
+      "status": "STARTUP_PENDING",
+      "superseded": false
+    },
     {
       "label": "Kaggle T4 exact masked recipes",
       "observedAt": "2026-12-13T04:02:13Z",
@@ -24,20 +42,20 @@
     },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
-      "observedAt": "2026-12-13T03:45:21Z",
+      "observedAt": "2026-12-13T04:13:40Z",
       "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 signed neutral comparison",
-      "observedAt": "2026-12-13T03:39:33Z",
-      "status": "STAGED",
+      "observedAt": "2026-12-13T04:13:40Z",
+      "status": "STARTUP_PENDING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 focused CAS beam practice",
-      "observedAt": "2026-12-13T03:31:58Z",
-      "status": "STARTUP_PENDING",
+      "observedAt": "2026-12-13T04:07:56Z",
+      "status": "ERROR",
       "superseded": false
     },
     {
@@ -180,7 +198,7 @@
     },
     {
       "label": "Colab T4 stratified beam practice",
-      "observedAt": "2026-12-12T23:50:51Z",
+      "observedAt": "2026-12-13T04:11:35Z",
       "status": "CONNECTION_UNAVAILABLE",
       "superseded": false
     },
@@ -284,6 +302,6 @@
     "standalone": 30083
   },
   "schema": 1,
-  "verifiedAt": "2026-12-13T01:10:47Z",
+  "verifiedAt": "2026-12-13T04:08:09Z",
   "verifiedScore": 124790
 }
