@@ -2,18 +2,18 @@
   "acceptedScore": 124794,
   "alerts": [
     "Kaggle accepted 124,794. Both exact validators confirm 124,793 locally. The next automatic checkpoint is 123,881.",
-    "The scored high-headroom pilot is running. A second 50-puzzle pilot waits for a GPU slot with a detached cloud watcher.",
-    "The paired-bridge practice worker stopped at CUDA compilation before its fixture. A compile-only diagnostic is in progress."
+    "The high-headroom scored pilot finished all 200 attempts and found zero cuts. Kaggle admitted the separate stratified scored pilot. Physical startup is pending.",
+    "The paired-bridge compilation fix passed on two physical T4s. The corrected private build is staged."
   ],
-  "asOf": "2026-12-13T00:50:16Z",
+  "asOf": "2026-12-13T00:58:36Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121911,
+  "leaderScore": 121906,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 high-headroom scored pilot",
-      "observedAt": "2026-12-13T00:50:16Z",
-      "status": "RUNNING",
+      "observedAt": "2026-12-13T00:58:36Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -24,14 +24,14 @@
     },
     {
       "label": "Kaggle T4 stratified scored pilot",
-      "observedAt": "2026-12-13T00:50:16Z",
-      "status": "WAITING_FOR_GPU_SLOT",
+      "observedAt": "2026-12-13T00:58:36Z",
+      "status": "UNREPORTED",
       "superseded": false
     },
     {
       "label": "Kaggle T4 paired-bridge practice",
-      "observedAt": "2026-12-13T00:50:16Z",
-      "status": "COMPILATION_ERROR",
+      "observedAt": "2026-12-13T00:58:36Z",
+      "status": "CORRECTED_BUILD_STAGED",
       "superseded": false
     },
     {
