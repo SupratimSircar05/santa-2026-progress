@@ -1,15 +1,27 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "The scored CAS pilot completed 200 attempts with zero cuts. Both referees verified all 50 puzzles.",
-    "Kaggle accepted the probe-budget comparison for execution. The projected-grounding compile fix passed offline replay. Signed neutral is staged.",
+    "Exact masked recipe and shared quotient benchmarks passed offline checks and are staged.",
+    "The focused beam and 12-versus-32 probe jobs are admitted. Kaggle has yet to report worker execution.",
     "Kaggle accepted 124,790. A strict lead over 121,896 requires 2,895 cuts."
   ],
-  "asOf": "2026-12-13T03:45:21Z",
+  "asOf": "2026-12-13T04:02:13Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121896,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Kaggle T4 exact masked recipes",
+      "observedAt": "2026-12-13T04:02:13Z",
+      "status": "STAGED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 shared quotient roots",
+      "observedAt": "2026-12-13T04:02:13Z",
+      "status": "STAGED",
+      "superseded": false
+    },
     {
       "label": "Kaggle T4 CAS probe-budget comparison",
       "observedAt": "2026-12-13T03:45:21Z",
