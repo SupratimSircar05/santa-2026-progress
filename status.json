@@ -5,15 +5,15 @@
     "Crossover replay saved 12 practice instructions. Two puzzles missed the required repeat coverage, so the verified portfolio is unchanged.",
     "The separate shared-quotient run completed with zero cuts. The alternate-route benchmark has two physical T4s. The confirmation stage was rate-limited."
   ],
-  "asOf": "2026-12-13T05:11:01.131606+00:00",
+  "asOf": "2026-12-13T05:16:16.580067+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121500,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Crossed-support practice",
-      "status": "RUNNING",
-      "observedAt": "2026-12-13T05:11:01.131606+00:00"
+      "status": "COMPLETE",
+      "observedAt": "2026-12-13T05:16:16.580067+00:00"
     },
     {
       "label": "Masked R1 practice",
