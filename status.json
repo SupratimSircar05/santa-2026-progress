@@ -1,7 +1,8 @@
 {
-  "acceptedScore": 124786,
+  "acceptedScore": 124783,
   "alerts": [
-    "Local exact replay improved to 124,783. Kaggle accepts 124,786, and the leader is at 121,000. The next submission checkpoint is 123,881.",
+    "Kaggle accepted 124,783. The leader is at 120,900. A strict lead requires 3,884 cuts. The next automatic checkpoint is 123,881.",
+    "The full 200-puzzle CUDA transport benchmark is running as a detached Kaggle notebook.",
     "Two physical T4s completed all 200 scored pilot attempts. Both arms replayed at 7,551 instructions.",
     "On 12 practice rows, all 48 cold and persistent outputs matched. Startup plus request time averaged 430.43 ms cold and 19.09 ms with a reused CUDA context.",
     "Causal grounding completed 800 matched attempts on two T4 GPUs. Exact replay confirmed 30,059 practice instructions, a one-instruction gain. The method qualified for a scored pilot.",
@@ -12,16 +13,20 @@
     "The 50-puzzle CAS scored pilot finished all 400 attempts on two T4 GPUs. Both validators scored it at 10,716 with zero instruction savings.",
     "Masked R1 scored pilot finished 400 of 400 attempts at 10,716 with zero cuts. Whole-target CRT finished 800 of 800 practice attempts at 30,069 with zero cuts.",
     "Split-paid quotient practice finished 800 of 800 attempts across 200 puzzles on two T4s and saved zero instructions. Its verified input was 30,069.",
-    "Retirement-ranked cohort practice is queued on Kaggle for a matched 200-puzzle test.",
     "Focused Beam scored pilot finished 400 of 400 attempts across 50 puzzles at 11,737 instructions, with zero cuts.",
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
     "Kaggle TPU is queued. Colab reports that the current account has reached its GPU usage limit."
   ],
-  "asOf": "2026-12-13T11:13:56+00:00",
+  "asOf": "2026-12-13T12:01:28.987166+00:00",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121000,
+  "leaderScore": 120900,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Full CUDA transport practice",
+      "observedAt": "2026-12-13T12:01:28.987166+00:00",
+      "status": "RUNNING"
+    },
     {
       "label": "Causal scored pilot",
       "observedAt": "2026-12-13T11:13:56+00:00",
@@ -74,8 +79,8 @@
     },
     {
       "label": "Retirement-ranked cohort practice",
-      "observedAt": "2026-12-13T08:32:41Z",
-      "status": "QUEUED"
+      "observedAt": "2026-12-13T12:01:28.987166+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Typed TPU practice",
