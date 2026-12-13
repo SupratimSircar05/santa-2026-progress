@@ -1,18 +1,48 @@
 {
-  "acceptedScore": 124794,
+  "acceptedScore": 124790,
   "alerts": [
-    "Both exact validators confirm 124,790 locally after three cuts on one puzzle. Kaggle last accepted 124,794. The next checkpoint is 123,881.",
-    "The corrected paired-bridge benchmark passed its physical fixtures on two T4s and started the practice rows.",
-    "A batched GPU repair test is staged. The admitted stratified scored test is waiting for a reported runtime."
+    "Kaggle accepted 124,790 instructions, four fewer than the previous entry. Both validators passed all 1,000 puzzles.",
+    "The 50-puzzle stratified scored pilot passed exact replay and saved zero instructions.",
+    "The batched tails and matched restart tests are running on Kaggle T4s. The masked-recipe test is staged."
   ],
-  "asOf": "2026-12-13T01:10:47Z",
+  "asOf": "2026-12-13T01:35:20Z",
   "autoSubmit": "UNARMED",
-  "leaderScore": 121906,
+  "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle T4 batched repair tails",
-      "observedAt": "2026-12-13T01:10:47Z",
+      "observedAt": "2026-12-13T01:35:20Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 ranked R2 practice",
+      "observedAt": "2026-12-13T01:35:20Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 stratified scored pilot",
+      "observedAt": "2026-12-13T01:35:20Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 paired-bridge practice",
+      "observedAt": "2026-12-13T01:35:20Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 matched practice restarts",
+      "observedAt": "2026-12-13T01:35:20Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 alternate predecessor recipes",
+      "observedAt": "2026-12-13T01:35:20Z",
       "status": "STAGED",
       "superseded": false
     },
@@ -20,24 +50,6 @@
       "label": "Kaggle T4 high-headroom scored pilot",
       "observedAt": "2026-12-13T01:10:47Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 ranked R2 practice",
-      "observedAt": "2026-12-13T01:10:47Z",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 stratified scored pilot",
-      "observedAt": "2026-12-13T01:10:47Z",
-      "status": "UNREPORTED",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 paired-bridge practice",
-      "observedAt": "2026-12-13T01:10:47Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
