@@ -1,18 +1,36 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Kaggle accepted 124,790 instructions, four fewer than the previous entry. Both validators passed all 1,000 puzzles.",
-    "The 50-puzzle stratified scored pilot passed exact replay and saved zero instructions.",
-    "The batched tails and matched restart tests are running on Kaggle T4s. The masked-recipe test is staged."
+    "The paired bridge saved two instructions on practice. Both referees validated all 200 puzzles at 30,110.",
+    "The two-helper benchmark is staged. Its cloud watcher will start it when a GPU batch slot opens.",
+    "Kaggle accepted 124,790 instructions. The next checkpoint is 123,881."
   ],
-  "asOf": "2026-12-13T01:35:20Z",
+  "asOf": "2026-12-13T01:51:02Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
+      "label": "Kaggle T4 paired-bridge practice",
+      "observedAt": "2026-12-13T01:51:02Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 two-helper practice",
+      "observedAt": "2026-12-13T01:51:02Z",
+      "status": "STAGED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 matched practice restarts",
+      "observedAt": "2026-12-13T01:51:02Z",
+      "status": "RUNNING",
+      "superseded": false
+    },
+    {
       "label": "Kaggle T4 batched repair tails",
-      "observedAt": "2026-12-13T01:35:20Z",
+      "observedAt": "2026-12-13T01:51:02Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -26,18 +44,6 @@
       "label": "Kaggle T4 stratified scored pilot",
       "observedAt": "2026-12-13T01:35:20Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 paired-bridge practice",
-      "observedAt": "2026-12-13T01:35:20Z",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 matched practice restarts",
-      "observedAt": "2026-12-13T01:35:20Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
@@ -181,11 +187,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T00:37:16Z",
+    "confirmedAt": "2026-12-13T01:49:26Z",
     "delta": -2,
-    "portfolio": 30112,
-    "priorPortfolio": 30114,
-    "standalone": 30124
+    "portfolio": 30110,
+    "priorPortfolio": 30112,
+    "standalone": 30112
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T01:10:47Z",
