@@ -2,7 +2,7 @@
   "acceptedScore": 124783,
   "alerts": [
     "Kaggle accepted 124,783. The leader is at 120,700. A strict lead requires 4,084 cuts. The next automatic checkpoint is 123,881.",
-    "A dual-T4 notebook is testing whether the final target rebuild lets earlier targets share helpers on all 200 practice puzzles.",
+    "The final-target rebuild test finished 400 paired requests on two T4s. All six practice banks replayed at 30,059. A follow-up is testing register schedules for 33 cheaper arithmetic graphs.",
     "The full CUDA transport check matched 800 of 800 replies on 200 puzzles. Startup plus request averaged 442.11 ms cold and 4.28 ms persistent.",
     "Two physical T4s completed all 200 scored pilot attempts. Both arms replayed at 7,551 instructions.",
     "On 12 practice rows, all 48 cold and persistent outputs matched. Startup plus request time averaged 430.43 ms cold and 19.09 ms with a reused CUDA context.",
@@ -18,15 +18,15 @@
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
     "Kaggle TPU is queued. Colab reports that the current account has reached its GPU usage limit."
   ],
-  "asOf": "2026-12-13T14:09:19.555395+00:00",
+  "asOf": "2026-12-13T14:15:54.535032+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 120700,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Staged final-target reuse practice",
-      "observedAt": "2026-12-13T14:09:19.555395+00:00",
-      "status": "RUNNING"
+      "observedAt": "2026-12-13T14:15:54.535032+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Full CUDA transport practice",
