@@ -2,7 +2,7 @@
   "acceptedScore": 124783,
   "alerts": [
     "Kaggle accepted 124,783. The leader is at 120,900. A strict lead requires 3,884 cuts. The next automatic checkpoint is 123,881.",
-    "The full 200-puzzle CUDA transport benchmark is running as a detached Kaggle notebook.",
+    "The full CUDA transport check matched 800 of 800 replies on 200 puzzles. Startup plus request averaged 442.11 ms cold and 4.28 ms persistent.",
     "Two physical T4s completed all 200 scored pilot attempts. Both arms replayed at 7,551 instructions.",
     "On 12 practice rows, all 48 cold and persistent outputs matched. Startup plus request time averaged 430.43 ms cold and 19.09 ms with a reused CUDA context.",
     "Causal grounding completed 800 matched attempts on two T4 GPUs. Exact replay confirmed 30,059 practice instructions, a one-instruction gain. The method qualified for a scored pilot.",
@@ -17,15 +17,15 @@
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
     "Kaggle TPU is queued. Colab reports that the current account has reached its GPU usage limit."
   ],
-  "asOf": "2026-12-13T12:01:28.987166+00:00",
+  "asOf": "2026-12-13T12:06:03.784532+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 120900,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Full CUDA transport practice",
-      "observedAt": "2026-12-13T12:01:28.987166+00:00",
-      "status": "RUNNING"
+      "observedAt": "2026-12-13T12:06:03.784532+00:00",
+      "status": "COMPLETE"
     },
     {
       "label": "Causal scored pilot",
