@@ -1,25 +1,31 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Two-key junction and cached-midpoint practice runs are running in Kaggle with detached cloud collectors.",
-    "Atomic-min added zero cuts beyond the CAS control. The control showed twelve diagnostic practice cuts and the benchmark missed its timing gate. Verified practice stays at 30,105.",
-    "The batched-tail scored run verified 50/50 puzzles and found zero cuts. Kaggle accepted 124,790. A strict lead requires 2,893 cuts."
+    "Fixed CAS and cached-midpoint practice runs are active on Kaggle, with detached cloud collectors.",
+    "The physical two-key run verified all 200 practice puzzles at 30,105 and found zero cuts over 800 attempts.",
+    "Kaggle accepted 124,790. A strict first-place lead still requires 2,893 cuts."
   ],
-  "asOf": "2026-12-13T02:46:06Z",
+  "asOf": "2026-12-13T02:55:12Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle T4 two-key junction practice",
-      "observedAt": "2026-12-13T02:46:06Z",
+      "label": "Kaggle T4 fixed CAS practice",
+      "observedAt": "2026-12-13T02:55:12Z",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 cached midpoint practice",
-      "observedAt": "2026-12-13T02:46:06Z",
+      "observedAt": "2026-12-13T02:55:12Z",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 two-key junction practice",
+      "observedAt": "2026-12-13T02:55:12Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
