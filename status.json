@@ -1,18 +1,42 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Practice is 30,110 instructions. Both exact referees validated all 200 puzzles.",
-    "The qualified paired bridge started its 50-puzzle scored test. Physical fixture results are pending.",
-    "Kaggle accepted 124,790. The next automatic checkpoint is 123,881."
+    "The batched-tail test saved five more instructions on practice. Both referees validated all 200 puzzles at 30,105.",
+    "The 50-puzzle paired-bridge scored run finished at 10,352 with zero improvements. A batched-tail scored test is in preparation.",
+    "Kaggle accepted 124,790. The next checkpoint is 123,881."
   ],
-  "asOf": "2026-12-13T02:01:31Z",
+  "asOf": "2026-12-13T02:18:31Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
       "label": "Kaggle paired-bridge scored transfer",
-      "observedAt": "2026-12-13T02:01:31Z",
+      "observedAt": "2026-12-13T02:18:31Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 two-helper practice",
+      "observedAt": "2026-12-13T02:18:31Z",
+      "status": "UNREPORTED",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 matched practice restarts",
+      "observedAt": "2026-12-13T02:18:31Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 batched repair tails",
+      "observedAt": "2026-12-13T02:18:31Z",
+      "status": "COMPLETE",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 retained shared correction",
+      "observedAt": "2026-12-13T02:18:31Z",
       "status": "RUNNING",
       "superseded": false
     },
@@ -20,24 +44,6 @@
       "label": "Kaggle T4 paired-bridge practice",
       "observedAt": "2026-12-13T01:51:02Z",
       "status": "COMPLETE",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 two-helper practice",
-      "observedAt": "2026-12-13T01:51:02Z",
-      "status": "STAGED",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 matched practice restarts",
-      "observedAt": "2026-12-13T01:51:02Z",
-      "status": "RUNNING",
-      "superseded": false
-    },
-    {
-      "label": "Kaggle T4 batched repair tails",
-      "observedAt": "2026-12-13T01:51:02Z",
-      "status": "RUNNING",
       "superseded": false
     },
     {
@@ -193,11 +199,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T01:49:26Z",
-    "delta": -2,
-    "portfolio": 30110,
-    "priorPortfolio": 30112,
-    "standalone": 30112
+    "confirmedAt": "2026-12-13T02:16:36Z",
+    "delta": -5,
+    "portfolio": 30105,
+    "priorPortfolio": 30110,
+    "standalone": 30107
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T01:10:47Z",
