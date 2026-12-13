@@ -1,25 +1,31 @@
 {
   "acceptedScore": 124790,
   "alerts": [
-    "Fixed CAS and cached-midpoint practice runs are active on Kaggle, with detached cloud collectors.",
-    "The physical two-key run verified all 200 practice puzzles at 30,105 and found zero cuts over 800 attempts.",
-    "Kaggle accepted 124,790. A strict first-place lead still requires 2,893 cuts."
+    "Fixed CAS verified 22 repeat-stable practice cuts across 14 puzzles. Both exact validators confirmed 30,083.",
+    "The scored CAS pilot is in preparation. The two-star and cached-midpoint benchmarks are running in Kaggle.",
+    "Kaggle accepted 124,790. A strict first-place lead requires 2,893 scored cuts."
   ],
-  "asOf": "2026-12-13T02:55:12Z",
+  "asOf": "2026-12-13T03:02:17Z",
   "autoSubmit": "UNARMED",
   "leaderScore": 121898,
   "nextCheckpoint": 123881,
   "notebooks": [
     {
-      "label": "Kaggle T4 fixed CAS practice",
-      "observedAt": "2026-12-13T02:55:12Z",
+      "label": "Kaggle T4 two-star practice",
+      "observedAt": "2026-12-13T03:02:17Z",
       "status": "RUNNING",
       "superseded": false
     },
     {
       "label": "Kaggle T4 cached midpoint practice",
-      "observedAt": "2026-12-13T02:55:12Z",
+      "observedAt": "2026-12-13T03:02:17Z",
       "status": "RUNNING",
+      "superseded": false
+    },
+    {
+      "label": "Kaggle T4 fixed CAS practice",
+      "observedAt": "2026-12-13T03:02:17Z",
+      "status": "COMPLETE",
       "superseded": false
     },
     {
@@ -229,11 +235,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T02:16:36Z",
-    "delta": -5,
-    "portfolio": 30105,
-    "priorPortfolio": 30110,
-    "standalone": 30107
+    "confirmedAt": "2026-12-13T03:02:17Z",
+    "delta": -22,
+    "portfolio": 30083,
+    "priorPortfolio": 30105,
+    "standalone": 30083
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T01:10:47Z",
