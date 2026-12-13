@@ -2,6 +2,7 @@
   "acceptedScore": 124786,
   "alerts": [
     "Kaggle accepted 124,786. First place is 121,100, requiring 3,687 cuts for a strict lead.",
+    "Causal grounding completed 800 matched attempts on two T4 GPUs. Exact replay confirmed 30,059 practice instructions, a one-instruction gain. The method qualified for a scored pilot.",
     "Joint-band practice completed 800 attempts in the private editor on two T4 GPUs. Both arms replayed at 30,060, saving two instructions. The cross-band treatment added zero cuts.",
     "Transposed affine practice v2 is queued on Kaggle. It can use one or two compatible GPUs. Physical benchmark results are pending.",
     "Transposed affine practice stopped before benchmarking because the run could not verify two distinct Tesla T4 GPUs. Zero attempts completed.",
@@ -14,14 +15,18 @@
     "Ordered cross-exit and joint exact-divisor routing each finished 800 of 800 attempts across 200 practice puzzles at 30,069 instructions, with zero cuts.",
     "Kaggle TPU is queued. Colab reports that the current account has reached its GPU usage limit.",
     "Focused Beam and its matched control cut the combined practice score from 30,071 to 30,069.",
-    "Quotient-window and paid-correction practice each finished with zero cuts.",
-    "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
+    "Quotient-window and paid-correction practice each finished with zero cuts."
   ],
-  "asOf": "2026-12-13T09:23:19+00:00",
+  "asOf": "2026-12-13T10:05:30+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121100,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Causal grounding practice",
+      "observedAt": "2026-12-13T10:05:30+00:00",
+      "status": "COMPLETE"
+    },
     {
       "label": "Joint-band practice",
       "observedAt": "2026-12-13T09:23:19+00:00",
@@ -449,11 +454,11 @@
   ],
   "practice": {
     "audit": "CONFIRMED",
-    "confirmedAt": "2026-12-13T09:23:19+00:00",
-    "delta": -2,
-    "portfolio": 30060,
-    "priorPortfolio": 30062,
-    "standalone": 30060
+    "confirmedAt": "2026-12-13T10:05:30+00:00",
+    "delta": -1,
+    "portfolio": 30059,
+    "priorPortfolio": 30060,
+    "standalone": 30059
   },
   "schema": 1,
   "verifiedAt": "2026-12-13T07:15:16Z",
