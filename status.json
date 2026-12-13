@@ -3,14 +3,24 @@
   "alerts": [
     "Verified portfolio reached 124,786. Kaggle accepted 124,787. First place is 121,300, so the verified portfolio needs 3,487 cuts for a strict lead.",
     "Shifted-product practice finished on two T4s. All 200 puzzles replayed. Score 30,071 with zero cuts.",
-    "Kaggle rate-limited the paired residual notebook. Colab T4 allocation was still pending at the last check.",
+    "Quotient-window and Focused Beam each reported two physical T4s. Both practice runs are in progress.",
     "Hosted GitHub Actions jobs are not starting. The submission publisher is unarmed."
   ],
-  "asOf": "2026-12-13T06:47:58.654821+00:00",
+  "asOf": "2026-12-13T07:00:44.440408+00:00",
   "autoSubmit": "UNARMED",
   "leaderScore": 121300,
   "nextCheckpoint": 123881,
   "notebooks": [
+    {
+      "label": "Quotient-window practice",
+      "observedAt": "2026-12-13T07:00:44.440408+00:00",
+      "status": "RUNNING"
+    },
+    {
+      "label": "Focused Beam R2 practice",
+      "observedAt": "2026-12-13T07:00:44.440408+00:00",
+      "status": "RUNNING"
+    },
     {
       "label": "Paid correction practice",
       "observedAt": "2026-12-13T06:47:58.654821+00:00",
@@ -35,11 +45,6 @@
       "label": "Crossed support components scored",
       "observedAt": "2026-12-13T06:18:46.375212+00:00",
       "status": "COMPLETE"
-    },
-    {
-      "label": "Focused Beam R2 practice",
-      "observedAt": "2026-12-13T06:18:46.375212+00:00",
-      "status": "QUEUED"
     },
     {
       "label": "Typed TPU practice",
